@@ -1,24 +1,25 @@
 # Core IPTV Generation Report
 
-## Playlist Log @ 2026-11-29 21:53 UTC
+## Playlist Log @ 2026-11-30 12:04 UTC
 
-### ✅ Active Streams: 279
-❌ Dead Streams: 10
+### ✅ Active Streams: 170
+❌ Dead Streams: 11
 
-_Skipped 728 dead live-event streams — event links expire when the match ends._
+_Skipped 230 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
-| [Telemundo Internacional](http://45.70.168.162:80/play/a01k/index.m3u8) | Entertainment | URL Error (timed out) |
-| [Starz](http://89.187.179.148:826/1368/gXwiagaXda/1271) | Movies & Premium | HTTP Error (403) |
-| [Altitude Sports](https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363ced8/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZWQ4OjE3OTU5OTY4MDM4NDM6Y2RubGl2ZXR2LnR2OmJkODQyOWJmZTE3ODA5MGYuNmUxY2M1M2MxMWMxNTZiZjZhYzIwYjRmMmFkMzZhZTA1ZThmYTMwMDcxODgwNThmZWFhMmEwZGQwMzI5ODZlOA) | Sports | HTTP Error (503) |
-| [NFL Network](https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf40/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQwOjE3OTU5OTY4MDYzMDE6Y2RubGl2ZXR2LnR2OjFjZjBjNGQxNmFjYzk0YmUuYzE0MThhZGIxM2NlYjFmNzBiYzRiOGI2MWVjZjU5MzExMWI2ZjYwYzkwZjA0MzY0YjhjYzhhNDY1YjUyZWM5OQ) | Sports | HTTP Error (502) |
-| [NHL Network](https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQ0OjE3OTU5OTY4MDY1MjA6Y2RubGl2ZXR2LnR2OmM0YTI0NDA4MWMzNThiNjYuODA2MWZlMWY2MzBkZDBkNWNmYmRkOWM4ZGEzZmU2NzRhNzg2NDk4ODcxNDZlNzk0N2YwOGQxZjYxMTYwMWU5Yw) | Sports | HTTP Error (503) |
-| [Sky Sports Tennis](https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c867/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODY3OjE3OTU5OTY4MDg4NTc6Y2RubGl2ZXR2LnR2OmQwMjMzMGRlMGE5M2U1YjcuNzQxNjI3MzJjY2VmYjFkMDVlMTk4YzRlZTFiMWJmMTUwMmE2YmM5MmFiYWM3Nzc4OTI0YWZiMjBkYjdlM2Q4Mw) | Sports | HTTP Error (503) |
-| [Space City Home Network](https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIxOjE3OTU5OTY4MDkwODg6Y2RubGl2ZXR2LnR2OmYxMTIxYmZjNWIzMGViN2YuMDZmNTliYzc1Y2JiOWE5MjE5MDc3N2U0ZGQ3ZTdjZWE1YjUyNDJhNDE1NDFjNTA2NjgwMGMxOTQ5ZWRmYmM4MA) | Sports | HTTP Error (503) |
-| [TNT Sports 4](https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c89b/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODliOjE3OTU5OTY4MTAyMDA6Y2RubGl2ZXR2LnR2OjhmOWQ2YmMyODYwZTc0NDguYWJkYzVkNDg2MDQ1NWRkOWY3YzRiZTQ4ZjdkNjA5YTA3ZGFmM2RjZjMyNDMxMzQwNDg1OGQ3NGFiZGIzOTVjMg) | Sports | HTTP Error (503) |
-| [TSN 1](https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed37/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDM3OjE3OTU5OTY4MTA2MDc6Y2RubGl2ZXR2LnR2OjE4OGJjNGE4OWVjMTZmZTAuY2UyZjllNzA3NGE0ZDFhZDhhMDdkMDgwMjAwNWE3NGJjZDFlZGMzMjNlYWJlYWQwMjliMGY3MzhkZDAyNWM0OQ) | Sports | HTTP Error (503) |
-| [TSN 2](https://cdnlivetv.tv/secure/api/v1/6add40b12d4a99e07363ed3a/playlist.m3u8?token=NmFkZDQwYjEyZDRhOTllMDczNjNlZDNhOjE3OTU5OTY4MTA4MjM6Y2RubGl2ZXR2LnR2OjdkMmJhYTA1MmUzODMyMTkuZjFiNDk2NDU0YmYxYjA1MTE4MWY5MjMyNTAzZjA5MDdmOWNiNGFmZWEzZjJjYWUyZGE0ZTUxMmViMDA4NGU3Yw) | Sports | HTTP Error (503) |
+| [Discovery Channel](http://212.5.144.156:8080/discovery/index.m3u8) | Documentary & Reality | HTTP Error (403) |
+| [History Channel](http://212.5.144.156:8080/history/index.m3u8) | Documentary & Reality | HTTP Error (403) |
+| [Investigation Discovery](http://212.5.144.156:8080/id/index.m3u8) | Documentary & Reality | HTTP Error (403) |
+| [Nat Geo](http://212.5.144.156:8080/natgeo/index.m3u8) | Documentary & Reality | HTTP Error (403) |
+| [Disney Channel](http://212.5.144.156:8080/disney/index.m3u8) | Kids & Family | HTTP Error (403) |
+| [Nick Jr](http://212.5.144.156:8080/nickjr/index.m3u8) | Kids & Family | HTTP Error (403) |
+| [MSG](https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf32/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjMyOjE3OTYwNTA4MDU0NjU6Y2RubGl2ZXR2LnR2Ojk4NWZhYjgzNzBmMWQyMGMuZGQ4YjdmYWY3ZjA3MmVkZmQzZmYwNjJjZTQ0ZmE3YjZlZmYwOGZlOTQ5ODcxOGY1NDcyNzI4NDcxMjhlNTA4OQ) | Sports | HTTP Error (503) |
+| [NHL Network](https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363cf44/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNjZjQ0OjE3OTYwNTA4MDU4NzI6Y2RubGl2ZXR2LnR2OjkyNDFjNDUzMTZlZDE1ZjEuMjk5ZThhOGY3ZTFkNWNhMGRhY2NmYjZiM2Y5Nzk4MTQwODcyY2VjNzVmM2E0YTMxNjlhOGEyNTZjMjVkYzAxNw) | Sports | HTTP Error (503) |
+| [Space City Home Network](https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b1/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIxOjE3OTYwNTA4MDc5MjM6Y2RubGl2ZXR2LnR2OjQ4YWZlMTRkNzNlZDA1NDcuYzMyMjMxODFiOGU2NjU2MTQ0YWI2NzMyNjNkNzU3NjA4NjhmMDY4YTg0OWI3YTllODRjM2Y0M2Q2ZTc5NjNmNw) | Sports | HTTP Error (503) |
+| [SportsNet New York](https://cdnlivetv.tv/secure/api/v1/6add40af2d4a99e07363d4b3/playlist.m3u8?token=NmFkZDQwYWYyZDRhOTllMDczNjNkNGIzOjE3OTYwNTA4MDgxNDA6Y2RubGl2ZXR2LnR2OjBmMTcwYzY5ZGQ2OTA4NDcuNDUxODljZjFiMjIyZWZkMjE2NzAwYzFjNmVhMjI2YWE5MzAwZTM1ZGY1MTY4ZDY5MjJjMjczOTBiYzQ2YzY0OA) | Sports | HTTP Error (503) |
+| [TNT Sports 3](https://cdnlivetv.tv/secure/api/v1/6add40ae2d4a99e07363c897/playlist.m3u8?token=NmFkZDQwYWUyZDRhOTllMDczNjNjODk3OjE3OTYwNTA4MDg3NDI6Y2RubGl2ZXR2LnR2OmMwZDBlYzg1OTdkOGRiMWUuZDFkOGJhNzgyZTE5NTljMWFjZDljYTQ3ZGU4NDljYTI3Mzg2Y2JlNDBhZjE3NzM5NDcxNjhlOGFhMDc5NjYxOA) | Sports | HTTP Error (503) |
 
 ---
 
@@ -31,18 +32,17 @@ _Skipped 728 dead live-event streams — event links expire when the match ends.
 | Category | Channels |
 | --- | ---: |
 | Documentary & Reality | 15 |
-| Entertainment | 52 |
-| Kids & Family | 8 |
-| Live - American Football | 109 |
-| Live - Basketball | 15 |
-| Live - Hockey | 15 |
-| Live - Other Events | 350 |
-| Live - Soccer | 356 |
-| Live - Tennis | 1 |
+| Entertainment | 53 |
+| Kids & Family | 9 |
+| Live - American Football | 28 |
+| Live - Basketball | 10 |
+| Live - Hockey | 6 |
+| Live - Other Events | 92 |
+| Live - Soccer | 99 |
 | Movies & Premium | 14 |
-| Music | 4 |
-| News & Weather | 30 |
-| Sports | 48 |
+| Music | 5 |
+| News & Weather | 31 |
+| Sports | 49 |
 
 ### Sources
 
