@@ -1,12 +1,8 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="DodomaTV.tz" tvg-name="Dodoma TV" tvg-logo="https://gradetv.net/logos/DodomaTV.tz" tvg-country="TZ" group-title="entertainment",Dodoma TV
-https://m3m8.gradetv.net/api/s/DodomaTV.tz%3ASD%3A5752.m3u8
 #EXTINF:-1 tvg-id="IBNTV.tz" tvg-name="IBN TV" tvg-logo="https://gradetv.net/logos/IBNTV.tz" tvg-country="TZ" group-title="documentary",IBN TV
 https://m3m8.gradetv.net/api/s/IBNTV.tz%3ASD%3A7531.m3u8
 #EXTINF:-1 tvg-id="IBNTVAfrica.tz" tvg-name="IBN TV Africa" tvg-logo="https://gradetv.net/logos/IBNTVAfrica.tz" tvg-country="TZ" group-title="documentary",IBN TV Africa
 https://m3m8.gradetv.net/api/s/IBNTVAfrica.tz%3ASD%3A7532.m3u8
-#EXTINF:-1 tvg-id="MahaasinTV.tz" tvg-name="Mahaasin TV" tvg-logo="https://gradetv.net/logos/MahaasinTV.tz" tvg-country="TZ" group-title="documentary",Mahaasin TV
-https://m3m8.gradetv.net/api/s/MahaasinTV.tz%3ASD%3A8838.m3u8
 #EXTINF:-1 tvg-id="TraceAfrica.fr" tvg-name="Trace Africa" tvg-logo="https://gradetv.net/logos/TraceAfrica.fr" tvg-country="FR" group-title="music",Trace Africa
 https://m3m8.gradetv.net/api/s/TraceAfrica.fr%3ASD%3A15060.m3u8
 #EXTINF:-1 tvg-id="TraceAfrikora.fr" tvg-name="Trace Afrikora" tvg-logo="https://gradetv.net/logos/TraceAfrikora.fr" tvg-country="FR" group-title="music",Trace Afrikora
@@ -19,8 +15,6 @@ https://m3m8.gradetv.net/api/s/TraceBrazuca.fr%3ASD%3Ah72463ccff59a8983a719092d0
 https://m3m8.gradetv.net/api/s/TraceCaribbean.fr%3ASD%3A15066.m3u8
 #EXTINF:-1 tvg-id="TraceGospel.fr" tvg-name="Trace Gospel" tvg-logo="https://gradetv.net/logos/TraceGospel.fr" tvg-country="FR" group-title="music",Trace Gospel
 https://m3m8.gradetv.net/api/s/TraceGospel.fr%3ANigeriaandEastAfrica%3A15067.m3u8
-#EXTINF:-1 tvg-id="TraceIvoire.fr" tvg-name="Trace Ivoire" tvg-logo="https://gradetv.net/logos/TraceIvoire.fr" tvg-country="FR" group-title="music",Trace Ivoire
-https://m3m8.gradetv.net/api/s/TraceIvoire.fr%3ASD%3A15070.m3u8
 #EXTINF:-1 tvg-id="TraceJama.fr" tvg-name="Trace Jama" tvg-logo="https://gradetv.net/logos/TraceJama.fr" tvg-country="FR" group-title="music",Trace Jama
 https://m3m8.gradetv.net/api/s/TraceJama.fr%3ASD%3A15071.m3u8
 #EXTINF:-1 tvg-id="TraceKitoko.fr" tvg-name="Trace Kitoko" tvg-logo="https://gradetv.net/logos/TraceKitoko.fr" tvg-country="FR" group-title="music",Trace Kitoko
