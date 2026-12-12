@@ -27,8 +27,6 @@ http://200.59.191.177:8000/play/a0lb/index.m3u8
 https://123tv-mx1.flex-cdn.net/index.m3u8
 #EXTINF:-1 tvg-id="12TVParma.it.SD" tvg-name="12 TV Parma (540p) [Not 24/7]" tvg-logo="https://i.imgur.com/mBYxWOg.png" group-title="entertainment",12 TV Parma (540p) [Not 24/7]
 https://5929b138b139d.streamlock.net/12TVParma/livestream/playlist.m3u8
-#EXTINF:-1 tvg-id="12tv.es.SD" tvg-name="12tv (1080p)" tvg-logo="https://i.imgur.com/VSTgXsh.png" group-title="entertainment",12tv (1080p)
-https://cloud.streamingconnect.tv/hls/12tv/12tv2.m3u8
 #EXTINF:-1 tvg-id="13C.cl.SD" tvg-name="13C (1080p)" tvg-logo="https://i.imgur.com/Zfe2f5j.png" group-title="documentary",13C (1080p)
 https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
 #EXTINF:-1 tvg-id="13E.cl.SD" tvg-name="13E (720p)" tvg-logo="https://i.imgur.com/utI1tJV.png" group-title="entertainment",13E (720p)
@@ -101,8 +99,6 @@ https://mumt07.tangotv.in/zHjX9OFlTWENTYFOURNEWS/index.m3u8
 https://cdn4.mjunoon.tv:8087/streamtest/146M/chunks.m3u8
 #EXTINF:-1 tvg-id="24TV.tr.SD" tvg-name="24 TV (720p)" tvg-logo="https://i.imgur.com/8FO41es.png" group-title="news",24 TV (720p)
 https://turkmedya-live.ercdn.net/tv24/tv24.m3u8
-#EXTINF:-1 tvg-id="28kanala.es.SD" tvg-name="28 kanala" tvg-logo="https://i.imgur.com/DyvK28q.png" group-title="entertainment",28 kanala
-https://streaming.28kanala.eus/hls/z.m3u8
 #EXTINF:-1 tvg-id="2900Happiness.se.DK" tvg-name="2900 Happiness" tvg-logo="https://images.pluto.tv/channels/6720bc6cdaad7f000872a6e2/colorLogoPNG.png" group-title="entertainment",2900 Happiness
 https://jmp2.uk/plu-6720bc6cdaad7f000872a6e2.m3u8
 #EXTINF:-1 tvg-id="2GB.au.SD" tvg-name="2GB (1080p)" tvg-logo="https://i.ibb.co/jwM8DFG/2GB-1.png" group-title="news",2GB (1080p)
@@ -1165,10 +1161,8 @@ https://ahasatv.lk/live-stream/rewind-3600.m3u8
 https://tv.sunnahmediagroupe.com/index.m3u8
 #EXTINF:-1 tvg-id="AhlulbaytTV.uk.SD" tvg-name="Ahlulbayt TV (1080p)" tvg-logo="https://i.imgur.com/lNGJGjy.png" group-title="documentary",Ahlulbayt TV (1080p)
 https://cd198.anystream.uk:8082/hls/abtv3ng/index.m3u8
-#EXTINF:-1 tvg-id="AhoraTV.do.SD" tvg-name="Ahora TV (Dominican Republic) (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/dyJyuXc.png" group-title="entertainment",Ahora TV (Dominican Republic) (1080p) [Not 24/7]
+#EXTINF:-1 tvg-id="AhoraTV.do.SD" tvg-name="Ahora TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/dyJyuXc.png" group-title="entertainment",Ahora TV (1080p) [Not 24/7]
 https://stream.haislin.com/ahoratv/index.m3u8
-#EXTINF:-1 tvg-id="AhoraTV.es.SD" tvg-name="Ahora TV (Spain)" tvg-logo="https://i.imgur.com/pJjzVb2.png" group-title="entertainment",Ahora TV (Spain)
-https://tv.mediacp.eu/hls/ahoratv/ahoratv.m3u8
 #EXTINF:-1 tvg-id="AhsanTV.id.SD" tvg-name="Ahsan TV" tvg-logo="https://i.imgur.com/dZdUbYd.png" group-title="documentary",Ahsan TV
 https://5bf7b725107e5.streamlock.net/ahsantv/ahsantv/playlist.m3u8
 #EXTINF:-1 tvg-id="AigaioTV.gr.SD" tvg-name="Aigaio TV (720p)" tvg-logo="https://i.imgur.com/7LfuDJi.png" group-title="entertainment",Aigaio TV (720p)
@@ -1521,14 +1515,6 @@ http://31.148.48.15/Amedia_HIT_HD/index.m3u8
 http://31.148.48.15/Amedia_Premium_HD/index.m3u8
 #EXTINF:-1 tvg-id="AmenuveveTV.gh.SD" tvg-name="Amenuveve TV (1080p)" tvg-logo="https://i.imgur.com/dnnwFvd.png" group-title="documentary",Amenuveve TV (1080p)
 https://sankofasoftcloudstream.site/live/amenuvevetv/index.m3u8
-#EXTINF:-1 tvg-id="AmericaEstereoGuayaquil.ec.SD" tvg-name="America Estereo Guayaquil (360p)" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="entertainment",America Estereo Guayaquil (360p)
-https://video.makrodigital.com/americaestereoguayaquil/americaestereoguayaquil/playlist.m3u8
-#EXTINF:-1 tvg-id="AmericaEstereoIbarra.ec.SD" tvg-name="America Estereo Ibarra (720p)" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="entertainment",America Estereo Ibarra (720p)
-https://video.makrodigital.com/americaestereoibarra/americaestereoibarra/playlist.m3u8
-#EXTINF:-1 tvg-id="AmericaEstereoQuito.ec.SD" tvg-name="America Estereo Quito (1080p)" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="entertainment",America Estereo Quito (1080p)
-https://video.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8
-#EXTINF:-1 tvg-id="AmericaEstereoTulcan.ec.SD" tvg-name="America Estereo Tulcan (614p)" tvg-logo="https://i.imgur.com/gUqKymM.png" group-title="entertainment",America Estereo Tulcan (614p)
-https://video.makrodigital.com/americaestereotulcan/americaestereotulcan/playlist.m3u8
 #EXTINF:-1 tvg-id="AmericaInternacional.pe.SD" tvg-name="America Internacional (720p)" tvg-logo="https://i.imgur.com/4ZTKAGd.png" group-title="entertainment",America Internacional (720p)
 https://api-ott.americatv.com.pe/loggingmediaurlpassthrough/a.m3u8?ads.gdpr=0&ap=1&app_name=Whale+TV%2B&app_store=Browser&brand_name=&cb=&content_categories=IAB19-29%2CIAB12&content_custom_1_param=OTTera&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&content_episode=&content_genre=News&content_id=&content_livestream=1&content_producer_name=OTTera_AmericaTV_AmericaTelevision&content_season=&content_series=&content_title=&coppa=0&device_make=&device_model=&did=&dnt=&dur=&gdpr=1&gdpr_consent=&h=&ic=IAB1&id=10&ip=&language=&lmt=&max_dur=30&min_dur=5&mute=0&partner=whaletv&placement=1&rating=12%2B&skip=0&tag_id=139913&tv_language=&tv_model=&tv_vendor=&ua=&url=&us_privacy=1YNN&version=12&w=&wtv_channel_id=0470
 #EXTINF:-1 tvg-id="AmericaParaguay.py.SD" tvg-name="America Paraguay (1080p)" tvg-logo="https://i.imgur.com/0COKxet.png" group-title="entertainment",America Paraguay (1080p)
@@ -1607,8 +1593,6 @@ http://play.kankanlive.com/live/1711956137852982.m3u8
 https://livesg1.rtva.hiway.media/11a6d6f4-ee13-47c7-9c27-7313cf5424e2/manifest.m3u8
 #EXTINF:-1 tvg-id="Andromeda.us.Italy" tvg-name="Andromeda Italy (720p)" tvg-logo="https://i.imgur.com/6ot2lmd.png" group-title="entertainment",Andromeda Italy (720p)
 https://jmp2.uk/plu-60802d37ee238e0007c94e64.m3u8
-#EXTINF:-1 tvg-id="Andromeda.us.Spain" tvg-name="Andromeda" tvg-logo="https://i.imgur.com/6ot2lmd.png" group-title="entertainment",Andromeda
-https://jmp2.uk/plu-6850335b5965a2fd49f7e36d.m3u8
 #EXTINF:-1 tvg-id="Andromeda.us.UK" tvg-name="Andromeda UK" tvg-logo="https://i.imgur.com/6ot2lmd.png" group-title="entertainment",Andromeda UK
 https://jmp2.uk/plu-5e8db96bccae160007c71eec.m3u8
 #EXTINF:-1 tvg-id="AndyHaryana.in.SD" tvg-name="Andy Haryana (576p)" tvg-logo="https://i.imgur.com/rmCBD3e.png" group-title="music",Andy Haryana (576p)
@@ -1671,8 +1655,6 @@ https://pb-ioe9d0fpkd6pp.akamaized.net/playlist.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="AnimaxAsia.sg.India" tvg-name="Animax Asia India (1080p) [Geo-blocked]" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Animax.png" group-title="kids",Animax Asia India (1080p) [Geo-blocked]
 https://amg02159-kcglobal-amg02159c1-samsung-in-521.playouts.now.amagi.tv/playlist/amg02159-kcglobal-animax-samsungin/playlist.m3u8
-#EXTINF:-1 tvg-id="AnimaxAsia.sg.Taiwan" tvg-name="Animax Asia Taiwan" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6f/Animax.png/960px-Animax.png" group-title="kids",Animax Asia Taiwan
-http://125.227.210.55:3056/VideoInput/play.ts
 #EXTINF:-1 tvg-id="AnimeVision.es.SD" tvg-name="Anime Vision (1080p)" tvg-logo="https://i.imgur.com/pUpKznl.png" group-title="kids",Anime Vision (1080p)
 https://d1ujfw1zyymzyd.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-a6fukwkbxmex8/live/fast-channel-animevision-64527ec0/fast-channel-animevision-64527ec0.m3u8
 #EXTINF:-1 tvg-id="AnimeVisionClassics.es.SD" tvg-name="Anime Vision Classics (1080p)" tvg-logo="https://i.imgur.com/mTaiEE1.png" group-title="kids",Anime Vision Classics (1080p)
@@ -1737,8 +1719,6 @@ https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
 https://live77cdn2.antenaplay.ro/live2_aws4_sdi10/live2_aws4_sdi10_5000k.m3u8
 #EXTINF:-1 tvg-id="AntenaTV.mx.SD" tvg-name="Antena TV (1080p)" tvg-logo="https://i.imgur.com/1sAgSME.png" group-title="entertainment",Antena TV (1080p)
 https://5ca9af4645e15.streamlock.net/grd/videogrd/playlist.m3u8
-#EXTINF:-1 tvg-id="AntenaUnoRadiovideo.ec.SD" tvg-name="Antena Uno Radiovideo (360p)" tvg-logo="https://i.imgur.com/PCN6iZJ.png" group-title="entertainment",Antena Uno Radiovideo (360p)
-https://tvdatta.com:3578/live/antenaunolive.m3u8
 #EXTINF:-1 tvg-id="Antenna2TV.it.SD" tvg-name="Antenna 2 TV (720p)" tvg-logo="https://i.imgur.com/kNrzk3X.png" group-title="entertainment",Antenna 2 TV (720p)
 https://58f12ffd2447a.streamlock.net/Antenna2/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="AntennaSicilia.it.SD" tvg-name="Antenna Sicilia (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/fc/Antennasicilia.png" group-title="entertainment",Antenna Sicilia (720p)
@@ -1795,8 +1775,6 @@ https://stream.kaztrk.kz/regional/oraltv/index.m3u8
 https://stream.kaztrk.kz/regional/aktobetv/index.m3u8
 #EXTINF:-1 tvg-id="AraTV.ir.SD" tvg-name="Ara TV (720p)" tvg-logo="https://i.ibb.co/dwSHt2SG/Ara.png" group-title="entertainment",Ara TV (720p)
 https://ncdn.telewebion.ir/ara/live/playlist.m3u8
-#EXTINF:-1 tvg-id="ArabiTV.es.SD" tvg-name="Arabi TV (1080p)" tvg-logo="https://i.ibb.co/9Vp9Ghg/LOGO-WEB-ARABI-TV-3.png" group-title="entertainment",Arabi TV (1080p)
-https://streamtv2.elitecomunicacion.cloud:3628/live/arabitv2025live.m3u8
 #EXTINF:-1 tvg-id="ArabicaTV.lb.SD" tvg-name="Arabica TV (720p)" tvg-logo="https://i.imgur.com/sTOoDy1.png" group-title="music",Arabica TV (720p)
 http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
 #EXTINF:-1 tvg-id="AradanaTV.in.SD" tvg-name="Aradana TV (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s142649_ld_h9_aa.png?lock=720x540" group-title="documentary",Aradana TV (576p)
@@ -2307,8 +2285,6 @@ https://bbstv.ug/hls/ch01/index.m3u8
 https://live1.ovalcast.com:3916/live/bcngospeltvlive.m3u8
 #EXTINF:-1 tvg-id="BCSStarCrossTV.ng.SD" tvg-name="BCS StarCross TV (576p)" tvg-logo="https://i.imgur.com/VKv1Y6p.png" group-title="entertainment",BCS StarCross TV (576p)
 https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_001/Stream/playlist.m3u8
-#EXTINF:-1 tvg-id="BDN.es.SD" tvg-name="BDN (1080p)" tvg-logo="https://i.imgur.com/ktasO33.png" group-title="news",BDN (1080p)
-https://liveingesta318.cdnmedia.tv/badalonatvlive/smil:live.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="BDTelevision.gt.SD" tvg-name="BD Television (720p)" tvg-logo="https://i.ibb.co/VBJhHkJ/Fda27b8e352949c39c8d88de33a284a4.png" group-title="entertainment",BD Television (720p)
 https://stream.oursnetworktv.com/latin/telegtmb/playlist.m3u8
 #EXTINF:-1 tvg-id="BEATTV.nl.SD" tvg-name="BEATTV (1080p)" tvg-logo="https://i.imgur.com/egK33Dj.png" group-title="music",BEATTV (1080p)
@@ -3697,8 +3673,6 @@ http://102.129.186.182:81/cacciapesca/index.m3u8
 https://streamlov.alsolnet.com/cadena103/live/playlist.m3u8
 #EXTINF:-1 tvg-id="CadenaA.bo.LaPaz" tvg-name="Cadena A (576p)" tvg-logo="https://i.imgur.com/BxQPPAA.png" group-title="entertainment",Cadena A (576p)
 http://190.181.61.93:8000/play/a00k/index.m3u8
-#EXTINF:-1 tvg-id="CadenaElite.es.SD" tvg-name="Cadena Elite (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/3yeGDTP.png" group-title="music",Cadena Elite (720p) [Not 24/7]
-https://cloudvideo.servers10.com:8081/8004/index.m3u8
 #EXTINF:-1 tvg-id="CadenaTV.pe.HD" tvg-name="Cadena TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/stvzqzd.png" group-title="entertainment",Cadena TV (720p) [Not 24/7]
 https://tv.bitstreaming.net:3789/live/cdntvlive.m3u8
 #EXTINF:-1 tvg-id="CadenaTV.pe.SD" tvg-name="Cadena TV SD (720p)" tvg-logo="https://i.imgur.com/stvzqzd.png" group-title="entertainment",Cadena TV SD (720p)
@@ -3869,8 +3843,6 @@ https://5fc584f3f19c9.streamlock.net/canal22/smil:canal22.smil/playlist.m3u8
 https://live-evg10.tv360.bitel.com.pe/bitel/canal25ayacucho/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal25Jundiai.br.SD" tvg-name="Canal 25 Jundiai (404p) [Not 24/7]" tvg-logo="https://i.imgur.com/7igGMwH.png" group-title="entertainment",Canal 25 Jundiai (404p) [Not 24/7]
 https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8
-#EXTINF:-1 tvg-id="Canal25TV.es.SD" tvg-name="Canal 25 TV (1080p)" tvg-logo="https://i.imgur.com/p6YA5k0.png" group-title="entertainment",Canal 25 TV (1080p)
-https://limited49.todostreaming.es/live/tvbarbastro-livestream.m3u8
 #EXTINF:-1 tvg-id="Canal26.ar.SD" tvg-name="Canal 26 (Argentina) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Canal_26_logo_%282022%29.svg/500px-Canal_26_logo_%282022%29.svg.png" group-title="news",Canal 26 (Argentina) (1080p)
 https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
 #EXTINF:-1 tvg-id="Canal26.mx.SD" tvg-name="Canal 26 (Mexico) (1080p)" tvg-logo="https://i.imgur.com/PAvnVN9.png" group-title="entertainment",Canal 26 (Mexico) (1080p)
@@ -3935,8 +3907,6 @@ http://45.186.106.207:8000/play/a09t/index.m3u8
 http://186.33.57.100:8000/play/a2s8/index.m3u8
 #EXTINF:-1 tvg-id="Canal44.mx.SD" tvg-name="Canal 44 (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/YDp8MlN.png" group-title="entertainment",Canal 44 (720p) [Not 24/7]
 https://5e50264bd6766.streamlock.net/canal442/videocanal442/playlist.m3u8
-#EXTINF:-1 tvg-id="Canal45.es.SD" tvg-name="Canal 45 (576p)" tvg-logo="https://i.imgur.com/yEfSnGt.png" group-title="entertainment",Canal 45 (576p)
-https://nlb1-live.emitstream.com/hls/625csn5et2iszm9oze65/master.m3u8
 #EXTINF:-1 tvg-id="Canal4Catalunya.es.SD" tvg-name="Canal 4 Catalunya (1080p)" tvg-logo="https://i.imgur.com/tQh8C3s.png" group-title="entertainment",Canal 4 Catalunya (1080p)
 https://5caf24a595d94.streamlock.net:1937/8014/8014/playlist.m3u8
 #EXTINF:-1 tvg-id="Canal4Esquel.ar.SD" tvg-name="Canal 4 Esquel (720p)" tvg-logo="https://i.imgur.com/6kbOr16.png" group-title="entertainment",Canal 4 Esquel (720p)
@@ -3971,8 +3941,6 @@ https://online.coopmorteros.coop/canal50/vivo.m3u8
 https://live.cn51hn.com/live/cn51.m3u8
 #EXTINF:-1 tvg-id="Canal55TelemoriscoTV.co.SD" tvg-name="Canal 55 Telemorisco TV (1080p)" tvg-logo="https://i.imgur.com/9BwZyhM.jpg" group-title="entertainment",Canal 55 Telemorisco TV (1080p)
 https://canal.mediaserver.com.co/live/telemorisco.m3u8
-#EXTINF:-1 tvg-id="Canal56.es.SD" tvg-name="Canal 56 (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/pwRVbCz.png" group-title="entertainment",Canal 56 (576p) [Not 24/7]
-https://videos.canal56.com/directe/stream/index.m3u8
 #EXTINF:-1 tvg-id="Canal56QuieroTV.bo.SD" tvg-name="Canal 56 Quiero TV (720p)" tvg-logo="https://i.imgur.com/l9kDNld.jpeg" group-title="entertainment",Canal 56 Quiero TV (720p)
 http://45.5.118.152:8000/play/a08z/index.m3u8
 #EXTINF:-1 tvg-id="Canal5DelPueblo.ar.SD" tvg-name="Canal 5 Del Pueblo [Not 24/7]" tvg-logo="https://i.ibb.co/XzcYYMc/Canal-5-alcorta-ver.jpg" group-title="entertainment",Canal 5 Del Pueblo [Not 24/7]
@@ -4073,8 +4041,6 @@ https://stmv1.voxtvhd.com.br/canalalmatv/canalalmatv/playlist.m3u8
 https://canalalphaju.vedge.infomaniak.com/livecast/ik:canalalphaju/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalAlphaNeuchatel.ch.SD" tvg-name="Canal Alpha Neuchatel (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/eQ8xHK9.jpg" group-title="entertainment",Canal Alpha Neuchatel (1080p) [Not 24/7]
 https://canalalpha.vedge.infomaniak.com/livecast/ik:canalalpha/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalC.co.SD" tvg-name="Canal C (720p)" tvg-logo="https://i.imgur.com/0ff3XdX.png" group-title="entertainment",Canal C (720p)
-https://edge.teveo.net/live/AeABOlYHoQDRhjDuzE8yZuPnxYgy8KguQj3-RcKWFrJe5mP5_c8G23Jd-F0S87B3iFD1wUWAna7a3xsv51YUYPQdL1TbVkViD4q-usyf3VZoGdqRlA/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalCHD.co.SD" tvg-name="Canal CHD" tvg-logo="https://i.imgur.com/cNv1MPs.jpeg" group-title="entertainment",Canal CHD
 https://vs20.live.opencaster.com/canalchd2025_8d99626c/index.m3u8
 #EXTINF:-1 tvg-id="CanalCalimaTV.co.SD" tvg-name="Canal Calima TV (720p)" tvg-logo="https://i.imgur.com/6YxtyUR.jpeg" group-title="entertainment",Canal Calima TV (720p)
@@ -4083,8 +4049,6 @@ https://movil.ejeserver.com/live/calimatv.m3u8
 http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
 #EXTINF:-1 tvg-id="CanalCaribe.cu.SD" tvg-name="Canal Caribe (720p)" tvg-logo="https://i.imgur.com/CV5Rz35.png" group-title="news",Canal Caribe (720p)
 https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:CKZ3s6Wuv4gDjndG.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="CanalCartagena.co.SD" tvg-name="Canal Cartagena (1080p)" tvg-logo="https://i.imgur.com/1GSOBQO.png" group-title="entertainment",Canal Cartagena (1080p)
-https://edge.teveo.net/live/AeABZ8RuZMgANNctBwFHTmmkz-S1iw7OR8vjN8_sLs6rY0NNJ4IBRBcHqXbiMICuHVQBMuAXmnuHkdwJT8Z4lkjMI6rXEuefPfFSAxl80xK2Eo5ALA/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalCatorce.do.SD" tvg-name="Canal Catorce (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/iKLGBbA.png" group-title="entertainment",Canal Catorce (1080p) [Not 24/7]
 https://stream.haislin.com/14tv/index.m3u8
 #EXTINF:-1 tvg-id="CanalCdelZulia.ve.HD" tvg-name="Canal C del Zulia (1080p)" tvg-logo="https://i.imgur.com/ew44KOZ.png" group-title="entertainment",Canal C del Zulia (1080p)
@@ -4097,13 +4061,11 @@ https://canal.mediaserver.com.co/live/cinedios.m3u8
 https://canalcoin.garjim.es/hls/directo.m3u8
 #EXTINF:-1 tvg-id="CanalCongreso.co.SD" tvg-name="Canal Congreso (1080p)" tvg-logo="https://i.imgur.com/erJDwtY.jpeg" group-title="news",Canal Congreso (1080p)
 http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8
-#EXTINF:-1 tvg-id="CanalCosta.es.SD" tvg-name="CanalCosta (1080p)" tvg-logo="https://i.imgur.com/ap4FmYb.png" group-title="entertainment",CanalCosta (1080p)
-https://5f71743aa95e4.streamlock.net:1936/CanalcostaTV/endirecto/playlist.m3u8
 #EXTINF:-1 tvg-id="CanalCvision.ni.SD" tvg-name="Canal Cvision (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/WUq3NlG.png" group-title="entertainment",Canal Cvision (720p) [Not 24/7]
 https://stream.cvision.live/cvision_stream.m3u8
 #EXTINF:-1 tvg-id="CanalDTV.do.SD" tvg-name="Canal DTV (720p)" tvg-logo="https://i.imgur.com/JO5yuNC.png" group-title="entertainment",Canal DTV (720p)
 https://s.emisoras.tv:8081/dtv/index.m3u8
-#EXTINF:-1 tvg-id="CanalDiocesano.es.SD" tvg-name="Canal Diocesano (576p)" tvg-logo="https://i.imgur.com/uWhVKL3.png" group-title="entertainment",Canal Diocesano (576p)
+#EXTINF:-1 tvg-id="CanalDiocesano.es.SD" tvg-name="Canal Diocesano (576p)" tvg-logo="https://i.imgur.com/uWhVKL3.png" group-title="documentary",Canal Diocesano (576p)
 https://nlb2-live.emitstream.com/hls/5i3pxfuz4az356yu22ij/master.m3u8
 #EXTINF:-1 tvg-id="CanalDiplomatico.ve.SD" tvg-name="Canal Diplomatico" tvg-logo="https://i.ibb.co/34vsSzS/1439-Canal-Diplomatico.png" group-title="documentary",Canal Diplomatico
 https://master.myplaytv.com:2020/hls/canaldiplomatico/canaldiplomatico.m3u8
@@ -4489,7 +4451,7 @@ https://broadlio.com/hls/tv/cavi-tv.m3u8
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="CekmekoyTV.tr.SD" tvg-name="Cekmekoy TV (1080p)" tvg-logo="https://i.imgur.com/sjAGFWu.png" group-title="entertainment",Cekmekoy TV (1080p)
 https://cdn-cekmekoybeltv.yayin.com.tr/cekmekoybeltv/cekmekoybeltv_1080p/playlist.m3u8
-#EXTINF:-1 tvg-id="CelebTVUK.uk.HD" tvg-name="Celeb TV UK (1080p)" tvg-logo="https://phil.rocks/wp-content/uploads/2026/12/Logo-transparent1.png" group-title="music",Celeb TV UK (1080p)
+#EXTINF:-1 tvg-id="CelebTVUK.uk.HD" tvg-name="Celeb TV UK (1080p)" tvg-logo="https://phil.rocks/wp-content/uploads/2026/12/Celeb-TV-UK-IPTV.png" group-title="music",Celeb TV UK (1080p)
 https://tv.phil.rocks/live/stream.m3u8
 #EXTINF:-1 tvg-id="CelebesTV.id.SD" tvg-name="Celebes TV [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/id/8/81/Logo_Celebes_TV_2020.png" group-title="entertainment",Celebes TV [Not 24/7]
 https://ams.juraganstreaming.com:5443/LiveApp/streams/celebesmedia.m3u8
@@ -4775,8 +4737,6 @@ https://jmp2.uk/plu-66e1978babec540008ce41ac.m3u8
 https://amg13779-amg13779c1-amgplt0016.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg13779-amg13779c1-amgplt0016/playlist.m3u8
 #EXTINF:-1 tvg-id="CineLatino.mx.SD" tvg-name="CineLatino (720p)" tvg-logo="https://i.imgur.com/2V0R0xT.png" group-title="movies",CineLatino (720p)
 http://168.196.127.137:6001/play/a08o/index.m3u8
-#EXTINF:-1 tvg-id="CineMaraton.ro.SD" tvg-name="CineMaraton" tvg-logo="https://i.imgur.com/BY8UZa0.png" group-title="movies",CineMaraton
-https://dokagents.site/live/cinemaraton/mono.m3u8
 #EXTINF:-1 tvg-id="CineNanar.fr.SD" tvg-name="Cine Nanar (1080p)" tvg-logo="https://i.imgur.com/YnUZd3W.png" group-title="movies",Cine Nanar (1080p)
 https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CinePlusClassic.fr.SD" tvg-name="Cine+ Classic (1080p)" tvg-logo="https://i.imgur.com/y2zeLS3.jpeg" group-title="movies",Cine+ Classic (1080p)
@@ -5225,8 +5185,6 @@ https://tv.mediacp.eu:19360/cosmos/cosmos.m3u8
 https://canaletaplus.com:3922/live/cosmoslive.m3u8
 #EXTINF:-1 tvg-id="Cosmovision.co.SD" tvg-name="Cosmovision (720p)" tvg-logo="https://i.imgur.com/bj7Jd2q.png" group-title="entertainment",Cosmovision (720p)
 https://lbgo.bozztv.com/ssh101/ssh101/Cosmovisión/playlist.m3u8
-#EXTINF:-1 tvg-id="CostaNoroesteTV.es.SD" tvg-name="Costa Noroeste TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/iM9AN6Z.png" group-title="entertainment",Costa Noroeste TV (1080p) [Not 24/7]
-https://limited31.todostreaming.es/live/noroestetv-livestream.m3u8
 #EXTINF:-1 tvg-id="CostaRicaChannel.cr.SD" tvg-name="Costa Rica Channel (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/N4pFVVF.png" group-title="documentary",Costa Rica Channel (576p) [Not 24/7]
 https://video0.rogohosting.com:19360/8006/8006.m3u8
 #EXTINF:-1 tvg-id="CotoBrusTV.cr.SD" tvg-name="Coto Brus TV (720p)" tvg-logo="https://i.ibb.co/vJZqrFY/a4ed367c69c23110d458a332af95be0be64566f288ccb5f261689344e6ba5e0d.png" group-title="entertainment",Coto Brus TV (720p)
@@ -5283,8 +5241,6 @@ https://afxporigin.telemedia.co.za/afxp/abr_crimeandevidence/playlist.m3u8
 https://jmp2.uk/plu-64ddcbb14c5ed80008fad416.m3u8
 #EXTINF:-1 tvg-id="CrimenesImperfectos.us.SD" tvg-name="Crimenes Imperfectos" tvg-logo="https://i.imgur.com/kzUrWR5.png" group-title="entertainment",Crimenes Imperfectos
 https://jmp2.uk/plu-5e94cd036cc69d0007e8a1ba.m3u8
-#EXTINF:-1 tvg-id="CristiaccionPlus.co.SD" tvg-name="Cristiaccion Plus (720p)" tvg-logo="https://i.imgur.com/bfVfNsw.png" group-title="documentary",Cristiaccion Plus (720p)
-https://edge.teveo.net/live/AeABXf-PqpGyr88FNcEJ8K1kRJ7q9_7ogXmjYN1fPNUHaVjK5j7lvpclUoaWvsvbir0EDXPiv-kOY3XcB1isVvsBzDRsRpVm3bV86-K9A6mmpw2RsQ/playlist.m3u8
 #EXTINF:-1 tvg-id="CristoTV.gt.SD" tvg-name="Cristo TV (480p)" tvg-logo="https://i.ibb.co/c2czW3M/Screenshot-20231201-180316.jpg" group-title="documentary",Cristo TV (480p)
 https://stream.oursnetworktv.com/latin/CristoTV/playlist.m3u8
 #EXTINF:-1 tvg-id="CristoVisionCanal31.cr.SD" tvg-name="Cristo Vision Canal 31" tvg-logo="https://i.imgur.com/CFXZ8j0.png" group-title="documentary",Cristo Vision Canal 31
@@ -5815,10 +5771,6 @@ https://streaming.cloud.innovasur.es/mmj/index.m3u8
 https://jmp2.uk/plu-61f1d27a189ed10007b7393e.m3u8
 #EXTINF:-1 tvg-id="Digi24.ro.SD" tvg-name="Digi 24 (720p)" tvg-logo="https://i.imgur.com/qmRnD0M.png" group-title="news",Digi 24 (720p)
 https://edge-ar.rcs-rds.ro/digi24ar/index.m3u8
-#EXTINF:-1 tvg-id="DigiAnimalWorld.ro.SD" tvg-name="Digi Animal World" tvg-logo="https://i.imgur.com/LUvGjAz.png" group-title="documentary",Digi Animal World
-https://dokagents.site/live/digianimalw/mono.m3u8
-#EXTINF:-1 tvg-id="DigiLife.ro.SD" tvg-name="Digi Life" tvg-logo="https://i.imgur.com/YhKpUkd.png" group-title="entertainment",Digi Life
-https://dokagents.site/live/digilife/mono.m3u8
 #EXTINF:-1 tvg-id="DigiSport2.ro.SD" tvg-name="Digi Sport 2 (1080i)" tvg-logo="https://i.imgur.com/KWDUi3v.png" group-title="sports",Digi Sport 2 (1080i)
 http://92.83.151.161:8808/play/a046/index.m3u8
 #EXTINF:-1 tvg-id="DigiSport3.ro.HD" tvg-name="Digi Sport 3 HD (1080i)" tvg-logo="https://i.imgur.com/T1ci5UK.png" group-title="sports",Digi Sport 3 HD (1080i)
@@ -5827,8 +5779,6 @@ http://92.83.151.161:8808/play/a048/index.m3u8
 https://rundle.tv/proxy5.php?src=https%3A%2F%2Fpulse1.sanseny001.shop%2Fkuk3%2Fusergendxt1v7slq2rnd-got.htm
 #EXTINF:-1 tvg-id="DigiSport4.ro.SD" tvg-name="Digi Sport 4 (1080i)" tvg-logo="https://i.imgur.com/Knj9I6f.png" group-title="sports",Digi Sport 4 (1080i)
 http://92.83.151.161:8808/play/a04d/index.m3u8
-#EXTINF:-1 tvg-id="DigiWorld.ro.SD" tvg-name="Digi World (576i)" tvg-logo="https://i.imgur.com/pGICS9K.png" group-title="entertainment",Digi World (576i)
-https://dokagents.site/live/digiworld/mono.m3u8
 #EXTINF:-1 tvg-id="Digital15.do.SD" tvg-name="Digital 15 (1080p)" tvg-logo="https://i.imgur.com/v3mkmZa.png" group-title="entertainment",Digital 15 (1080p)
 https://live2.telemicro.com.do/live/digital15cast_1080p/playlist.m3u8
 #EXTINF:-1 tvg-id="DigitalChannel.bj.SD" tvg-name="Digital Channel (480p)" tvg-logo="https://digitalchannel.bj/wp-content/uploads/2025/03/cropped-logo-192x192.png" group-title="entertainment",Digital Channel (480p)
@@ -6485,8 +6435,6 @@ http://edge01.cdn.omxx.net/live/ar/dz/xx/el_bilad/index.m3u8
 https://5d32e2b9b7eed.streamlock.net:4443/ectv/ectv/playlist.m3u8
 #EXTINF:-1 tvg-id="ElCanalFeliz.cl.SD" tvg-name="El Canal Feliz (720p)" tvg-logo="https://i.imgur.com/UlmYraS.png" group-title="entertainment",El Canal Feliz (720p)
 http://streaming.multicontenidos.cl:8081/live/canalfeliz/playlist.m3u8
-#EXTINF:-1 tvg-id="ElCanalco.co.SD" tvg-name="ElCanal.co (720p)" tvg-logo="https://i.imgur.com/gSZcZO5.png" group-title="entertainment",ElCanal.co (720p)
-https://edge.teveo.net/live/AeABskqaIsX1WZKZS3r45zTVRuvVFlIj3DyBnnUwbuU4zTF2AeO8WR7LUmMWN1uQvJ40x8117Npbd9NnklFPpzNXIENSbFHRowiangOw2pQiIc6lmg/playlist.m3u8
 #EXTINF:-1 tvg-id="ElCanaldelFutbol.ec.SD" tvg-name="El Canal del Futbol (576p)" tvg-logo="https://i.imgur.com/Wj5ZaJw.png" group-title="sports",El Canal del Futbol (576p)
 http://186.33.57.100:8000/play/a2bk/index.m3u8
 #EXTINF:-1 tvg-id="ElCentroTV.cl.SD" tvg-name="El Centro TV (720p)" tvg-logo="https://i.imgur.com/2KqGHvA.png" group-title="news",El Centro TV (720p)
@@ -6683,8 +6631,6 @@ https://stream.sstv.ge/live/sstv/playlist.m3u8
 https://5acade5fc0c29.streamlock.net/kabeljournal/live2020.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="ErzurumWebTV.tr.SD" tvg-name="Erzurum Web TV (720p)" tvg-logo="https://i.imgur.com/HF7N4Li.png" group-title="entertainment",Erzurum Web TV (720p)
 https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8
-#EXTINF:-1 tvg-id="EsTuTele.es.SD" tvg-name="EsTuTele (720p)" tvg-logo="https://i.imgur.com/bsAbcmC.png" group-title="entertainment",EsTuTele (720p)
-https://cloud.streamingconnect.tv/hls/estutele/estutele.m3u8
 #EXTINF:-1 tvg-id="Esaie45Tele.cg.SD" tvg-name="Esaie 45 Tele" tvg-logo="https://i.imgur.com/nc9QBnD.png" group-title="documentary",Esaie 45 Tele
 https://stream.berosat.live/hls/esaie45-tv/esaie45-tv.m3u8
 #EXTINF:-1 tvg-id="EscambiaCountyTV.us.SD" tvg-name="Escambia County TV (720p)" tvg-logo="https://i.imgur.com/TAvJdpo.png" group-title="news",Escambia County TV (720p)
@@ -7021,8 +6967,6 @@ http://38.87.224.19:2220/play/a03u/index.m3u8
 http://45.186.254.75:8000/play/a07j/index.m3u8
 #EXTINF:-1 tvg-id="FMITALIA.it.SD" tvg-name="FM ITALIA (1080p)" tvg-logo="https://i.imgur.com/54CO2u9.png" group-title="music",FM ITALIA (1080p)
 https://stream2.xdevel.com/video0s975817-1183/stream/playlist.m3u8
-#EXTINF:-1 tvg-id="FMMundo.ec.SD" tvg-name="FM Mundo (1080p)" tvg-logo="https://i.imgur.com/1nNnYQO.png" group-title="music",FM Mundo (1080p)
-https://video2.makrodigital.com/fmmundo/fmmundo/playlist.m3u8
 #EXTINF:-1 tvg-id="FMPlusTV.cl.SD" tvg-name="FM Plus TV (720p)" tvg-logo="https://i.imgur.com/1UokOyN.png" group-title="music",FM Plus TV (720p)
 https://v2.tustreaming.cl/fmplus/index.m3u8
 #EXTINF:-1 tvg-id="FMTV.uk.SD" tvg-name="FMTV [Not 24/7]" tvg-logo="https://i.imgur.com/vPxvbVv.png" group-title="music",FMTV [Not 24/7]
@@ -7087,8 +7031,6 @@ https://toonixhls.wns.live/hls/stream.m3u8
 http://15.204.246.24:8080/FXHD/index.m3u8
 #EXTINF:-1 tvg-id="FXLatinAmerica.us.South" tvg-name="FX Latin America South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="entertainment",FX Latin America South
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/fx-key/chunks.m3u8
-#EXTINF:-1 tvg-id="FXM.us.East" tvg-name="FXM (1080p)" tvg-logo="https://cdn1.edgedatg.com/aws/v2/fxnow/Config/video/9416865/8be9fa5d44c8ad685559379159e28ae9/284x160-Q75_8be9fa5d44c8ad685559379159e28ae9.png" group-title="movies",FXM (1080p)
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODEiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M182Xzc1XzEzMzkiLCJ0cyI6MTc5NjkzMjYyODYzM30
 #EXTINF:-1 tvg-id="FXX.us.East" tvg-name="FXX (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/FXX_Logo.svg/960px-FXX_Logo.svg.png" group-title="entertainment",FXX (1080p)
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0
 #EXTINF:-1 tvg-id="FYI.us.East" tvg-name="FYI (1080p)" tvg-logo="https://i.imgur.com/PggQk7F.png" group-title="documentary",FYI (1080p)
@@ -7327,7 +7269,7 @@ http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 http://168.196.127.137:6001/play/a09v/index.m3u8
 #EXTINF:-1 tvg-id="Foodxp.uk.SD" tvg-name="Foodxp (1080p)" tvg-logo="https://i.imgur.com/zOWog5j.png" group-title="documentary",Foodxp (1080p)
 https://techtraveleat.in/stream.m3u8?id=foodxp
-#EXTINF:-1 tvg-id="Foody.il.SD" tvg-name="Foody (1080p)" tvg-logo="https://images.open-epg.com/18748363.png" group-title="entertainment",Foody (1080p)
+#EXTINF:-1 tvg-id="Foody.il.SD" tvg-name="Foody (1080p)" tvg-logo="https://images.open-epg.com/18748363.png" group-title="documentary",Foody (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="ForYouTV.cm.SD" tvg-name="For You TV" tvg-logo="https://i.imgur.com/1oMboXL.png" group-title="news",For You TV
 https://stream.az-multimedia.com:3325/live/foryoutvlive.m3u8
@@ -8177,8 +8119,8 @@ http://123.254.93.7:1935/tvlive/livestream2/playlist.m3u8
 https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="HLAWDTV.kr.SD" tvg-name="HLAW-DTV (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/nqRWpUu.png" group-title="entertainment",HLAW-DTV (360p) [Not 24/7]
 http://andong.webcasting.co.kr/live/mbc/playlist.m3u8
-#EXTINF:-1 tvg-id="HLCGDTV.kr.SD" tvg-name="HLCG-DTV (360p) [Not 24/7]" tvg-logo="https://i.imgur.com/ABdmZMc.png" group-title="entertainment",HLCG-DTV (360p) [Not 24/7]
-http://61.82.49.4:1935/live/_definst_/tv.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="HLCGDTV.kr.SD" tvg-name="HLCG-DTV" tvg-logo="https://i.imgur.com/ABdmZMc.png" group-title="entertainment",HLCG-DTV
+https://media.g1tv.co.kr/live/_definst_/tv.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLCNDTV.kr.SD" tvg-name="HLCN-DTV (1080p)" tvg-logo="https://i.imgur.com/wmGJgYh.png" group-title="entertainment",HLCN-DTV (1080p)
 https://media.kjmbc.co.kr/hls/live/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="HLCQDTV.kr.SD" tvg-name="HLCQ-DTV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/HCbvAiM.png" group-title="entertainment",HLCQ-DTV (720p) [Not 24/7]
@@ -8638,7 +8580,7 @@ https://tv.huachotv.com/stream.m3u8
 #EXTINF:-1 tvg-id="HudaTV.eg.SD" tvg-name="Huda TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/1UUjU26.png" group-title="documentary",Huda TV (720p) [Not 24/7]
 https://cdn.bestream.io:19360/elfaro1/elfaro1.m3u8
 #EXTINF:-1 tvg-id="HuelvaTV.es.SD" tvg-name="Huelva TV (1080p)" tvg-logo="https://i.imgur.com/hEnpvKj.png" group-title="entertainment",Huelva TV (1080p)
-https://directo.huelvatv.com/memfs/0dec2061-5983-4369-95c7-3636aa08975b.m3u8
+https://directo.huelvatv.com/memfs/fea7d645-d064-45ca-ae1e-31e4fdde255c.m3u8
 #EXTINF:-1 tvg-id="HuilaTV.co.SD" tvg-name="Huila TV (1080p)" tvg-logo="https://i.imgur.com/hFlGHNZ.png" group-title="entertainment",Huila TV (1080p)
 https://server.asilivehd.com:3333/live/huilatvlive.m3u8
 #EXTINF:-1 tvg-id="HumNews.pk.SD" tvg-name="Hum News" tvg-logo="https://i.imgur.com/9OroocT.png" group-title="news",Hum News
@@ -8867,8 +8809,6 @@ https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 https://imagenuniversaltv.net:3771/live/iutvlive.m3u8
 #EXTINF:-1 tvg-id="ImaiTV.lk.SD" tvg-name="Imai TV (576i)" tvg-logo="https://i.imgur.com/9tODclu.png" group-title="documentary",Imai TV (576i)
 https://jalworldiptv.vercel.app/iptv/imaitv/playlist.m3u8
-#EXTINF:-1 tvg-id="ImamHusseinTV1.iq.SD" tvg-name="Imam Hussein TV 1 (1080p)" tvg-logo="https://i.imgur.com/pDdUvz7.png" group-title="documentary",Imam Hussein TV 1 (1080p)
-http://fa.imamhossaintv.com/live/ih1.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV2.iq.SD" tvg-name="Imam Hussein TV 2 (1080p)" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="documentary",Imam Hussein TV 2 (1080p)
 http://ar.imamhossaintv.com/live/ih2.m3u8
 #EXTINF:-1 tvg-id="ImamHusseinTV3.iq.SD" tvg-name="Imam Hussein TV 3 (1080p)" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="documentary",Imam Hussein TV 3 (1080p)
@@ -8881,8 +8821,6 @@ http://live.al-zahratv.com/live/playlist.m3u8
 http://live.imamhossaintv.com/live/ih6.m3u8
 #EXTINF:-1 tvg-id="ImanTV.us.SD" tvg-name="Iman TV (480p)" tvg-logo="https://i.imgur.com/Vo6cEYi.png" group-title="documentary",Iman TV (480p)
 https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8
-#EXTINF:-1 tvg-id="ImasTV.es.SD" tvg-name="Imas TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/a9hgTmM.png" group-title="entertainment",Imas TV (1080p) [Not 24/7]
-https://secure3.todostreaming.es/live/imastv-livestream.m3u8
 #EXTINF:-1 tvg-id="ImediTV.ge.SD" tvg-name="Imedi TV (1080p)" tvg-logo="https://i.imgur.com/94hNyxZ.png" group-title="entertainment",Imedi TV (1080p)
 https://tv.cdn.xsg.ge/imedihd/index.m3u8
 #EXTINF:-1 tvg-id="ImmaculataTV.ch.SD" tvg-name="Immaculata TV (720p)" tvg-logo="https://i.imgur.com/8WsYVpt.png" group-title="documentary",Immaculata TV (720p)
@@ -9007,8 +8945,6 @@ https://streamtv.intervenhosting.net:3439/hybrid/play.m3u8
 https://mist01.homestream.fun/hls/interactivotv2/index.m3u8
 #EXTINF:-1 tvg-id="InteralmeriaTV.es.SD" tvg-name="Interalmeria TV (1080p)" tvg-logo="https://i.imgur.com/ulSkAjZ.png" group-title="entertainment",Interalmeria TV (1080p)
 https://interalmeria.tv/directo/live.m3u8
-#EXTINF:-1 tvg-id="IntercomarcalTV.es.SD" tvg-name="Intercomarcal TV (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/KLPSnAT.png" group-title="entertainment",Intercomarcal TV (576p) [Not 24/7]
-https://streamingtvi.gestec-video.com/hls/tvixa.m3u8
 #EXTINF:-1 tvg-id="IntermediaTV.ro.SD" tvg-name="Intermedia TV (576p)" tvg-logo="https://i.imgur.com/cNXM4Mu.png" group-title="entertainment",Intermedia TV (576p)
 https://live.intermediatv.ro/ram/playlist.m3u8
 #EXTINF:-1 tvg-id="IntheKitchen.us.SD" tvg-name="In the Kitchen (720p)" tvg-logo="https://i.imgur.com/HrRUd6r.png" group-title="movies",In the Kitchen (720p)
@@ -10103,8 +10039,6 @@ https://eu1.servers10.com:8081/8004/index.m3u8
 https://oracle.streaminghd.cl/8126/8126/playlist.m3u8
 #EXTINF:-1 tvg-id="LaHoraTV.do.HD" tvg-name="La Hora TV (720p) [Not 24/7]" tvg-logo="https://lahoratv.org/imagen/lahora.jpeg" group-title="entertainment",La Hora TV (720p) [Not 24/7]
 https://edge.enhdtv.com/8206/index.m3u8
-#EXTINF:-1 tvg-id="LaKalle.co.SD" tvg-name="La Kalle (1080p)" tvg-logo="https://www.tdtparatodos.tv/sites/default/files/la_kalle.png" group-title="music",La Kalle (1080p)
-http://200.122.223.13:55000/play/la-kalle-tdt/index.m3u8
 #EXTINF:-1 tvg-id="LaMelinkanaTV.cl.SD" tvg-name="La Melinkana TV (720p)" tvg-logo="https://i.imgur.com/I0nzI1y.png" group-title="entertainment",La Melinkana TV (720p)
 https://v1.tustreaming.cl/melinkana/index.m3u8
 #EXTINF:-1 tvg-id="LaMetroTV.cl.SD" tvg-name="La Metro TV (1080p)" tvg-logo="https://i.imgur.com/0aoI5Zd.jpeg" group-title="entertainment",La Metro TV (1080p)
@@ -10113,8 +10047,6 @@ https://jireh-8-hls-video-us-isp.dps.live/hls-video/931b584451fa6dd1313ee66efbfd
 https://movil.ejeserver.com/live/lamoradatv.m3u8
 #EXTINF:-1 tvg-id="LaNuestra.cl.SD" tvg-name="La Nuestra (1080p)" tvg-logo="https://i.imgur.com/WExojSG.png" group-title="entertainment",La Nuestra (1080p)
 https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="LaNuevaRadioTV977.ec.SD" tvg-name="La Nueva Radio TV 97.7 (1080p)" tvg-logo="https://i.imgur.com/19FN4Lp.png" group-title="entertainment",La Nueva Radio TV 97.7 (1080p)
-https://sv72.ecuaradiotv.net/lanuevatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="LaNuovaTV.it.SD" tvg-name="La Nuova TV (1080p)" tvg-logo="https://i.imgur.com/OHMv86A.png" group-title="entertainment",La Nuova TV (1080p)
 https://play.video.serverroom.net/lanuovatvbas/livestream/playlist.m3u8
 #EXTINF:-1 tvg-id="LaPerlaRadioTV.ec.SD" tvg-name="La Perla Radio TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/8wDMgmB.jpg" group-title="music",La Perla Radio TV (720p) [Not 24/7]
@@ -10195,8 +10127,6 @@ https://52ee6512fee4427889eba89957975fa0.msvdn.net/live/S24350460/BEj8ZmQiQ9UG/p
 https://a.cdni.live/rodrigo2364/rodrigo2364/playlist.m3u8
 #EXTINF:-1 tvg-id="LanaTV.lb.SD" tvg-name="Lana TV (576p)" tvg-logo="https://i.imgur.com/xPoycVY.png" group-title="entertainment",Lana TV (576p)
 https://cdn.streamlane.tv/hls/ltv/master.m3u8
-#EXTINF:-1 tvg-id="LancelotTV.es.SD" tvg-name="Lancelot TV (404p)" tvg-logo="https://i.imgur.com/RlzVIJP.png" group-title="entertainment",Lancelot TV (404p)
-https://5c0956165db0b.streamlock.net:8090/directo/_definst_/lancelot.television/master.m3u8
 #EXTINF:-1 tvg-id="LandleTV.at.SD" tvg-name="Landle TV (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/omLVQ4r.png" group-title="entertainment",Landle TV (1080p) [Not 24/7]
 https://streaming13.huberwebmedia.at/LiveApp/streams/985585225397790082777809.m3u8
 #EXTINF:-1 tvg-id="LangSonTV.vn.SD" tvg-name="Lang Son TV (720p) [Geo-blocked]" tvg-logo="https://i.imgur.com/Sj7EjYT.png" group-title="entertainment",Lang Son TV (720p) [Geo-blocked]
@@ -10561,7 +10491,7 @@ http://dtv.vol.net.ua/M1-HD/index.m3u8
 http://88.212.7.14/live/m2_hun/index.m3u8
 #EXTINF:-1 tvg-id="M3UWorld4K.bd.HD" tvg-name="M3U World 4K (1080p)" tvg-logo="https://i.imgur.com/9V6lrgV.png" group-title="documentary",M3U World 4K (1080p)
 https://m3uworld4k.paid4k.workers.dev/index.m3u8
-#EXTINF:-1 tvg-id="M4Sport.hu.SD" tvg-name="M4 Sport (1080p)" tvg-logo="https://i.imgur.com/TQ4uJZk.png" group-title="sports",M4 Sport (1080p)
+#EXTINF:-1 tvg-id="M4Sport.hu.SD" tvg-name="M4 Sport (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d6/M4_Sport_2025.svg/revision/latest?cb=20250725212653" group-title="sports",M4 Sport (1080p)
 http://88.212.7.14/live/uatlmvixrr/index.m3u8
 #EXTINF:-1 tvg-id="M5.hu.SD" tvg-name="M5 (1080p)" tvg-logo="https://i.imgur.com/y21wFd0.png" group-title="kids",M5 (1080p)
 http://88.212.7.14/live/test_m_5_hun_atk_1200/playlist.m3u8
@@ -12447,14 +12377,14 @@ https://live.skystream.in/live/nattuvartha5945/tracks-v1a1/mono.m3u8
 http://broadcasttr.com:1935/naturaltv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca.AU" tvg-name="NatureTime AU (1080p)" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="documentary",NatureTime AU (1080p)
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
+#EXTINF:-1 tvg-id="NatureTime.ca.BR" tvg-name="NatureTime BR (720p)" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="documentary",NatureTime BR (720p)
+https://jmp2.uk/plu-681ba2ad93d3d19bcab47433.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca.ES" tvg-name="NatureTime ES (1080p)" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="documentary",NatureTime ES (1080p)
 https://shls-live-ak.akamaized.net/out/v1/b06a89a463764d3688cda337d40dc5bf/index.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca.France" tvg-name="NatureTime France (1080p)" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="documentary",NatureTime France (1080p)
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca.LATAM" tvg-name="NatureTime LATAM (684p)" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="documentary",NatureTime LATAM (684p)
 https://jmp2.uk/plu-681ba2729624e6275efe0044.m3u8
-#EXTINF:-1 tvg-id="NatureTime.ca.SD" tvg-name="NatureTime (1080p)" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="documentary",NatureTime (1080p)
-https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NatureTime.ca.UK" tvg-name="NatureTime UK (1080p)" tvg-logo="https://i.imgur.com/72JmyjM.png" group-title="documentary",NatureTime UK (1080p)
 https://amg01515-amg01515c43-samsung-gb-9038.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="Nauka.ru.SD" tvg-name="Nauka (1080p)" tvg-logo="https://i.imgur.com/ZZxzueO.png" group-title="documentary",Nauka (1080p)
@@ -12889,7 +12819,7 @@ https://videohd.live:19360/8076/8076.m3u8
 https://ntvcanal7.com.ar:81/dash/stream.mpd
 #EXTINF:-1 tvg-id="NortenaTv.ve.HD" tvg-name="Nortena Tv (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTjxdsPdnBB5hs1XZHDHtf0p8T861Vl1UlHE1ljD_IEtI9KlFtEAYsesMHh8RLuW6nIFLY&usqp=CAU" group-title="entertainment",Nortena Tv (1080p)
 https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8
-#EXTINF:-1 tvg-id="Nortevision.es.SD" tvg-name="Nortevision (1080p)" tvg-logo="https://i.imgur.com/C5SYw7B.png" group-title="entertainment",Nortevision (1080p)
+#EXTINF:-1 tvg-id="Nortevision.es.SD" tvg-name="Nortevision (1080p)" tvg-logo="https://i.imgur.com/C5SYw7B.png" group-title="news",Nortevision (1080p)
 http://amaru.dyndns.org:8870/1.m3u8
 #EXTINF:-1 tvg-id="NortheastLive.in.HD" tvg-name="Northeast Live (720p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NORTH_EAST_LIVE/images/LOGO_HD/image.png" group-title="news",Northeast Live (720p)
 https://server.thelegitpro.in/northeastlive/northeastlive/index.fmp4.m3u8
@@ -13921,8 +13851,6 @@ https://sistemastr.tropicalmoonmedia.com/live/7C452409423F57ADC960F6405635267F/7
 https://sirius.greenhosting.ru/PingvinRu/video.m3u8
 #EXTINF:-1 tvg-id="PingxiangTVNewsChannel.cn.SD" tvg-name="Pingxiang TV News Channel (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/Kc7htop.jpg" group-title="news",Pingxiang TV News Channel (576p) [Not 24/7]
 http://www.pxitv.com:8099/hls-live/livepkgr/_definst_/pxitvevent/pxtv1stream.m3u8
-#EXTINF:-1 tvg-id="PirineusTV.es.SD" tvg-name="Pirineus TV" tvg-logo="https://i.imgur.com/8b5znGY.png" group-title="entertainment",Pirineus TV
-https://s121.ipcamlive.com/streams/79kaqwjr2vmz4enfw/stream.m3u8
 #EXTINF:-1 tvg-id="Pitaara.in.SD" tvg-name="Pitaara (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PITAARA/images/LOGO_HD/image.png" group-title="movies",Pitaara (1080p)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8
 #EXTINF:-1 tvg-id="PitaaraComedy.in.SD" tvg-name="Pitaara Comedy (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/PitaaraComedy.png" group-title="entertainment",Pitaara Comedy (1080p)
@@ -14360,7 +14288,7 @@ https://jmp2.uk/plu-5d8beeb39b5d5d5f8c672530.m3u8
 #EXTINF:-1 tvg-id="PlutoTVLosnuevosdetectives.us.SD" tvg-name="Pluto TV Los nuevos detectives" tvg-logo="https://i.imgur.com/Iru8tqj.png" group-title="entertainment",Pluto TV Los nuevos detectives
 https://jmp2.uk/plu-5f1acba0d1f6340007db8843.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMelrosePlace.us.Spain" tvg-name="Pluto TV Melrose Place" tvg-logo="https://i.imgur.com/hXDj0fV.png" group-title="entertainment",Pluto TV Melrose Place
-https://jmp2.uk/plu-64be745340962900080b55e7.m3u8
+https://jmp2.uk/plu-6245c03922d9d4000760d205.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMilitary.us.SD" tvg-name="Pluto TV Military" tvg-logo="https://i.imgur.com/O8VXZB4.png" group-title="entertainment",Pluto TV Military
 https://jmp2.uk/plu-5bb3fea0f711fd76340eebff.m3u8
 #EXTINF:-1 tvg-id="PlutoTVMinutoParaGanar.us.SD" tvg-name="Pluto TV Minuto Para Ganar" tvg-logo="https://i.imgur.com/go5o1gB.png" group-title="entertainment",Pluto TV Minuto Para Ganar
@@ -14849,8 +14777,6 @@ https://5f22d76e220e1.streamlock.net/primantenna14/primantenna14/playlist.m3u8
 http://88.212.15.50/live/prima_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="Prima.ru.SD" tvg-name="Prima (Russia) (1080p)" tvg-logo="https://i.imgur.com/33XGMch.png" group-title="entertainment",Prima (Russia) (1080p)
 https://tele2dvrnat01-02.cdnvideo.ru/stream/NAT_Prima/hls/index.m3u8
-#EXTINF:-1 tvg-id="PrimaComedy.ro.SD" tvg-name="Prima Comedy" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/c/c6/Prima_Comedy_%282022-.n.v.%29.png" group-title="entertainment",Prima Comedy
-https://dokagents.site/live/primacomedy/mono.m3u8
 #EXTINF:-1 tvg-id="PrimaCool.cz.SD" tvg-name="Prima Cool" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Prima_Cool_logo_zelen%C3%A9.png/960px-Prima_Cool_logo_zelen%C3%A9.png" group-title="entertainment",Prima Cool
 http://88.212.15.50/live/prima_cool_cz_avc/index.m3u8
 #EXTINF:-1 tvg-id="PrimaCoolSK.sk.SD" tvg-name="Prima Cool SK (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/06/Prima_COOL_SK_logo.png" group-title="entertainment",Prima Cool SK (1080p)
@@ -14923,8 +14849,6 @@ https://cachestar.privesc.eu/liniar/moldova/playlist.m3u8
 http://91.235.165.117:8001/play/a082/index.m3u8
 #EXTINF:-1 tvg-id="ProBusiness.ru.SD" tvg-name="Pro Business (720p)" tvg-logo="https://i.imgur.com/1u8KvTD.png" group-title="business",Pro Business (720p)
 https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="ProCinema.ro.SD" tvg-name="Pro Cinema (576i)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a6/Pro_Cinema_logo_2022.svg/revision/latest/scale-to-width-down/1000?cb=20220419100521" group-title="movies",Pro Cinema (576i)
-https://dokagents.site/live/procinema/mono.m3u8
 #EXTINF:-1 tvg-id="ProLyubov.ru.SD" tvg-name="Pro Lyubov (1080p)" tvg-logo="https://i.imgur.com/QpIGAT0.png" group-title="entertainment",Pro Lyubov (1080p)
 http://hls127.freeott.top:8080/ProLubovHD/video.m3u8
 #EXTINF:-1 tvg-id="ProSieben.de.SD" tvg-name="ProSieben (1080p)" tvg-logo="https://i.imgur.com/zZOk3nh.png" group-title="entertainment",ProSieben (1080p)
@@ -15001,8 +14925,6 @@ https://bit.controlstreams.com:5443/LiveApp/streams/punt3.m3u8
 https://fox.hostlagarto.com:8081/puntacanatv/index.m3u8
 #EXTINF:-1 tvg-id="PuntlandTV.so.SD" tvg-name="Puntland TV (720p)" tvg-logo="https://i.imgur.com/C8EvQUo.png" group-title="entertainment",Puntland TV (720p)
 http://cdn.mediavisionuae.com:1935/live/putlandtv2.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="PuntoRojoRadio.ec.SD" tvg-name="Punto Rojo Radio (1080p)" tvg-logo="https://i.imgur.com/x98pulH.png" group-title="music",Punto Rojo Radio (1080p)
-https://video.makrodigital.com/radiopuntorojo/radiopuntorojo/playlist.m3u8
 #EXTINF:-1 tvg-id="PuntoTV.do.SD" tvg-name="Punto TV (1080p) [Not 24/7]" tvg-logo="https://imgur.com/vfvN6ox.png" group-title="entertainment",Punto TV (1080p) [Not 24/7]
 https://fox.hostlagarto.com:8081/puntotv/index.m3u8
 #EXTINF:-1 tvg-id="PuntoTVDigital40.do.SD" tvg-name="Punto TV Digital 40 (360p) [Geo-blocked]" tvg-logo="https://puntotvdigital.net/wp-content/uploads/2024/02/logo.png" group-title="entertainment",Punto TV Digital 40 (360p) [Geo-blocked]
@@ -15641,8 +15563,6 @@ https://56b50ada2d659.streamlock.net/RadioBirikinaTV/livestream/playlist.m3u8
 http://185.81.77.4/BocairentTV/index.m3u8
 #EXTINF:-1 tvg-id="RadioBohemiaTV.cl.SD" tvg-name="Radio Bohemia TV (1080p)" tvg-logo="https://cdn.m3u.cl/logo/1776_Radio_Bohemia_TV.png" group-title="entertainment",Radio Bohemia TV (1080p)
 https://portalstream.cl:8080/bohemia1.m3u8
-#EXTINF:-1 tvg-id="RadioBonita1067.ec.SD" tvg-name="Radio Bonita 106.7 (720p)" tvg-logo="https://i.imgur.com/IvZtqyz.png" group-title="music",Radio Bonita 106.7 (720p)
-https://cloudvideo.servers10.com:8081/8154/index.m3u8
 #EXTINF:-1 tvg-id="RadioBremenFernsehen.de.SD" tvg-name="Radio Bremen Fernsehen (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/wsTOcuX.png" group-title="entertainment",Radio Bremen Fernsehen (1080p) [Geo-blocked]
 https://rbhlslive.akamaized.net/hls/live/2020435/rbfs/master.m3u8
 #EXTINF:-1 tvg-id="RadioBrunoTV.it.SD" tvg-name="Radio Bruno TV (720p)" tvg-logo="https://i.imgur.com/WBcwDb7.png" group-title="music",Radio Bruno TV (720p)
@@ -15683,8 +15603,6 @@ https://tv.arkeo.cl:1936/elsembrador/elsembrador/playlist.m3u8
 http://45.63.116.205/hls2/stream1.m3u8
 #EXTINF:-1 tvg-id="RadioFantasiaTV.cl.SD" tvg-name="Radio Fantasia TV (720p)" tvg-logo="https://cdn.m3u.cl/logo/389_Radio_Fantasia_TV.png" group-title="entertainment",Radio Fantasia TV (720p)
 https://v2.tustreaming.cl/fantasiatv/index.m3u8
-#EXTINF:-1 tvg-id="RadioFantastica989FM.ec.SD" tvg-name="Radio Fantastica 98.9 FM (1080p)" tvg-logo="https://i.imgur.com/mpcIbrH.jpg" group-title="music",Radio Fantastica 98.9 FM (1080p)
-http://190.107.232.9:8082/livestream/stream.m3u8
 #EXTINF:-1 tvg-id="RadioFiestadeMilagrosTV.hn.SD" tvg-name="Radio Fiesta de Milagros TV (1080p)" tvg-logo="https://i.imgur.com/hqYPAYL.png" group-title="documentary",Radio Fiesta de Milagros TV (1080p)
 https://tv.webmedialive.com/fiestatv/live/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioFrecuenciaUno.cl.SD" tvg-name="Radio Frecuencia Uno (720p)" tvg-logo="https://cdn.m3u.cl/logo/1646_Radio_Frecuencia_Uno.png" group-title="entertainment",Radio Frecuencia Uno (720p)
@@ -16281,7 +16199,7 @@ http://45.166.93.156:9999/play/a0ff/index.m3u8
 https://edge14.vedge.infomaniak.com/livecast/ik:rhonetv/manifest.m3u8
 #EXTINF:-1 tvg-id="RiC.de.SD" tvg-name="RiC (1080p)" tvg-logo="https://i.imgur.com/4wMZ8Em.png" group-title="kids",RiC (1080p)
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
-#EXTINF:-1 tvg-id="RiCtoday.de.HD" tvg-name="RiC.today" group-title="entertainment",RiC.today
+#EXTINF:-1 tvg-id="RiCtoday.de.HD" tvg-name="RiC.today" tvg-logo="https://static.wikia.nocookie.net/tvfanon6528/images/d/d8/RiC.today_%282021-.n.v.%29.png/revision/latest?cb=20250526154046" group-title="entertainment",RiC.today
 http://88.212.7.14/live/test_ric_international_avc_25p/playlist.m3u8
 #EXTINF:-1 tvg-id="RiahTV.us.HD" tvg-name="Riah TV (720p)" tvg-logo="https://riahstudio.github.io/riah-tv/logo-512.png" group-title="movies",Riah TV (720p)
 https://tv.riahstudio.com/live.m3u8
@@ -16813,8 +16731,6 @@ https://cdn.pishow.tv/ott/live/1611/master.m3u8
 https://stream.ottlive.co.in/sakshitv/index.m3u8
 #EXTINF:-1 tvg-id="SakuranboTV.jp.JOCYDTV" tvg-name="Sakuranbo TV (1080i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a8/SAY_logo_1997.svg" group-title="entertainment",Sakuranbo TV (1080i)
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
-#EXTINF:-1 tvg-id="SalTelevision.es.SD" tvg-name="Sal Television" tvg-logo="https://i.imgur.com/7ewYJ4Y.jpg" group-title="entertainment",Sal Television
-https://nimble.tuyapro.es/saltv/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SalaamTV.in.SD" tvg-name="Salaam TV (720p)" tvg-logo="https://dtil.tmsimg.com/assets/s144466_ld_h15_aa.png?lock=720x540" group-title="news",Salaam TV (720p)
 https://d2o3r1shda7xvv.cloudfront.net/index_5.m3u8
 #EXTINF:-1 tvg-id="SalajeanulINFO.ro.SD" tvg-name="Salajeanul INFO (720p)" tvg-logo="https://i.imgur.com/IoSqOH7.png" group-title="entertainment",Salajeanul INFO (720p)
@@ -17285,8 +17201,6 @@ https://samitaorigin.tangotv.in/SINDHTV/SAMITAORIGIN/index.m3u8
 http://103.250.28.74:8000/play/a00u/index.m3u8
 #EXTINF:-1 tvg-id="SindhTVNews.pk.SD" tvg-name="Sindh TV News (1080p)" tvg-logo="https://i.imgur.com/Ap9K1lj.png" group-title="news",Sindh TV News (1080p)
 http://103.250.28.74:8000/play/a00v/index.m3u8
-#EXTINF:-1 tvg-id="Sintetasnohayparaiso.us.Spain" tvg-name="Sin tetas no hay paraiso" tvg-logo="https://i.imgur.com/fpwU2IQ.png" group-title="entertainment",Sin tetas no hay paraiso
-https://jmp2.uk/plu-604bdf4e6d0abc0007ba77ad.m3u8
 #EXTINF:-1 tvg-id="SionTV.ar.SD" tvg-name="Sion TV (1080p)" tvg-logo="https://i.imgur.com/qeroYLq.png" group-title="documentary",Sion TV (1080p)
 https://tv.streamcasthd.com:3536/live/siontvlive.m3u8
 #EXTINF:-1 tvg-id="SipingTV.cn.SD" tvg-name="Siping TV" tvg-logo="https://www.tvchinese.net/uploads/tv/sptv1.jpg" group-title="entertainment",Siping TV
@@ -18357,8 +18271,6 @@ https://stream.oursnetworktv.com/latin/TierraDeValientes/playlist.m3u8
 https://cloudvideo.servers10.com:8081/8230/index.m3u8
 #EXTINF:-1 tvg-id="TED.us.SD" tvg-name="TED (1080p)" tvg-logo="https://i.imgur.com/KeIhwNP.png" group-title="entertainment",TED (1080p)
 https://d1b16tvvxk3tnu.cloudfront.net/TED.m3u8
-#EXTINF:-1 tvg-id="TEF.es.SD" tvg-name="TEF" tvg-logo="https://i.imgur.com/WVVIDoA.png" group-title="entertainment",TEF
-https://tef.servertv.online:3268/live/teflive.m3u8
 #EXTINF:-1 tvg-id="TELE4Ojocaliente.mx.SD" tvg-name="TELE 4 Ojocaliente (720p)" tvg-logo="https://i.imgur.com/TkzIqR2.jpg" group-title="entertainment",TELE 4 Ojocaliente (720p)
 https://stream.oursnetworktv.com/latin/encoder53/playlist.m3u8
 #EXTINF:-1 tvg-id="TELE5.de.SD" tvg-name="TELE 5 (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Tele_5_Logo_2021.svg/500px-Tele_5_Logo_2021.svg.png" group-title="entertainment",TELE 5 (576p)
@@ -18677,7 +18589,7 @@ http://88.212.7.14/live/test_lichi_tv_atk_tv/playlist.m3u8
 https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=1278410942
 #EXTINF:-1 tvg-id="TV3.dk.SD" tvg-name="TV3 (Denmark)" tvg-logo="https://i.imgur.com/sCr0h4N.png" group-title="entertainment",TV3 (Denmark)
 https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=4096804646
-#EXTINF:-1 tvg-id="TV3.es.SD" tvg-name="TV3 (Spain) (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/TV3.svg/960px-TV3.svg.png" group-title="entertainment",TV3 (Spain) (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="TV3.es.SD" tvg-name="TV3 (Spain) (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/TV3.svg/960px-TV3.svg.png" group-title="news",TV3 (Spain) (1080p) [Geo-blocked]
 https://directes3-tv-cat.3catdirectes.cat/live-content/tv3-hls/master.m3u8
 #EXTINF:-1 tvg-id="TV3.gh.SD" tvg-name="TV3 (Ghana) (1080p)" tvg-logo="https://i.imgur.com/8t967Hq.png" group-title="entertainment",TV3 (Ghana) (1080p)
 https://cdn.adesaplus.com/TV3/index.m3u8
@@ -18691,7 +18603,7 @@ https://customer-ezarl905qqr949qs.cloudflarestream.com/856e914abd09e036ce9ce4fa6
 https://stream.tv30bharat.com/hls/shree/bhattji.m3u8
 #EXTINF:-1 tvg-id="TV38SudostNiedersachen.de.SD" tvg-name="TV38 Sudost-Niedersachen (1080p)" tvg-logo="https://i.imgur.com/ob9JJPU.png" group-title="entertainment",TV38 Sudost-Niedersachen (1080p)
 https://h057.video-stream-hosting.de/tv38-live/_definst_/smil:livestream.smil/playlist.m3u8?ref=
-#EXTINF:-1 tvg-id="TV3CAT.es.SD" tvg-name="TV3CAT (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/TV3CAT.svg/960px-TV3CAT.svg.png" group-title="entertainment",TV3CAT (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="TV3CAT.es.SD" tvg-name="TV3CAT (1080p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/TV3CAT.svg/960px-TV3CAT.svg.png" group-title="news",TV3CAT (1080p) [Geo-blocked]
 https://directes3-tv-es.3catdirectes.cat/live-content/tvc-hls/master.m3u8
 #EXTINF:-1 tvg-id="TV3Curitiba.br.SD" tvg-name="TV 3 Curitiba (720p)" tvg-logo="https://eswqkrogupaisirwcsys.supabase.co/storage/v1/object/public/mbc-media/canais/1776133208960-o2l2f7f02f.png" group-title="entertainment",TV 3 Curitiba (720p)
 https://stmv.webtvninjas.com.br/tv3/tv3/playlist.m3u8
@@ -18834,7 +18746,7 @@ https://video01.logicahost.com.br/tvalianca/tvalianca/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAlmassora.es.SD" tvg-name="TV Almassora (1080p)" tvg-logo="https://i.imgur.com/syeJXGh.png" group-title="entertainment",TV Almassora (1080p)
 https://play.turesportmedia.com/hls/abr_tvalmassora/index.m3u8
 #EXTINF:-1 tvg-id="TVAlsace.fr.HD" tvg-name="TV Alsace (1080p)" tvg-logo="https://academie.kasumay.international/ico/radioalsace.png" group-title="entertainment",TV Alsace (1080p)
-https://tvs.kasumay.international:8080/hls/radioalsace.m3u8
+https://tvs.kasumay.international/hls/radioalsace.m3u8
 #EXTINF:-1 tvg-id="TVAlternativa.br.SD" tvg-name="TV Alternativa (410p)" tvg-logo="https://i.imgur.com/wM9xXhc.png" group-title="entertainment",TV Alternativa (410p)
 https://stmv5.samcast.com.br/wagner7919/wagner7919/playlist.m3u8
 #EXTINF:-1 tvg-id="TVAndes.ve.SD" tvg-name="TV Andes (720p) [Not 24/7]" tvg-logo="https://i.ibb.co/c1YHQ8K/tvandes.png" group-title="entertainment",TV Andes (720p) [Not 24/7]
@@ -19041,17 +18953,17 @@ https://oqgdrog4d4rm-hls-live.5centscdn.com/tvdirect/f7b44cfafd5c52223d5498196c8
 http://135.125.238.20:8080/memfs/6c06b323-a7db-443a-a75f-b745da6ca308.m3u8
 #EXTINF:-1 tvg-id="TVEBahia.br.SD" tvg-name="TVE Bahia (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/TVE_Bahia_logo.svg/960px-TVE_Bahia_logo.svg.png" group-title="entertainment",TVE Bahia (1080p)
 http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
-#EXTINF:-1 tvg-id="TVEInternacionalAmerica.es.HD" tvg-name="TVE Internacional America HD (1080p) [Geo-blocked]" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="entertainment",TVE Internacional America HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="TVEInternacionalAmerica.es.HD" tvg-name="TVE Internacional America HD (1080p) [Geo-blocked]" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="news",TVE Internacional America HD (1080p) [Geo-blocked]
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
-#EXTINF:-1 tvg-id="TVEInternacionalAmerica.es.SD" tvg-name="TVE Internacional America (720p)" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="entertainment",TVE Internacional America (720p)
+#EXTINF:-1 tvg-id="TVEInternacionalAmerica.es.SD" tvg-name="TVE Internacional America (720p)" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="news",TVE Internacional America (720p)
 https://barinaslive1.boldmss.com/TVE/TVE.isml/index.m3u8
-#EXTINF:-1 tvg-id="TVEInternacionalAsiaOceania.es.HD" tvg-name="TVE Internacional Asia-Oceania HD (1080p) [Geo-blocked]" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="entertainment",TVE Internacional Asia-Oceania HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="TVEInternacionalAsiaOceania.es.HD" tvg-name="TVE Internacional Asia-Oceania HD (1080p) [Geo-blocked]" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="news",TVE Internacional Asia-Oceania HD (1080p) [Geo-blocked]
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_1080.m3u8
-#EXTINF:-1 tvg-id="TVEInternacionalAsiaOceania.es.SD" tvg-name="TVE Internacional Asia-Oceania (576p) [Geo-blocked]" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="entertainment",TVE Internacional Asia-Oceania (576p) [Geo-blocked]
+#EXTINF:-1 tvg-id="TVEInternacionalAsiaOceania.es.SD" tvg-name="TVE Internacional Asia-Oceania (576p) [Geo-blocked]" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="news",TVE Internacional Asia-Oceania (576p) [Geo-blocked]
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_asia_main_576.m3u8
-#EXTINF:-1 tvg-id="TVEInternacionalEurope.es.HD" tvg-name="TVE Internacional Europe HD (1080p) [Geo-blocked]" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="entertainment",TVE Internacional Europe HD (1080p) [Geo-blocked]
+#EXTINF:-1 tvg-id="TVEInternacionalEurope.es.HD" tvg-name="TVE Internacional Europe HD (1080p) [Geo-blocked]" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="news",TVE Internacional Europe HD (1080p) [Geo-blocked]
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_eu_main_1080.m3u8
-#EXTINF:-1 tvg-id="TVEInternacionalEurope.es.SD" tvg-name="TVE Internacional Europe (576p)" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="entertainment",TVE Internacional Europe (576p)
+#EXTINF:-1 tvg-id="TVEInternacionalEurope.es.SD" tvg-name="TVE Internacional Europe (576p)" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="news",TVE Internacional Europe (576p)
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="TVERA.mk.SD" tvg-name="TV ERA [Geo-blocked]" tvg-logo="https://i.imgur.com/ds0uf7A.png" group-title="entertainment",TV ERA [Geo-blocked]
 https://vipottbpkstream.vip.hr/Content/onevip-hls/Live/Channel(ERA)/index.m3u8
@@ -19310,7 +19222,7 @@ https://streamtv.intervenhosting.net:3529/live/tvmparatilive.m3u8
 #EXTINF:-1 tvg-id="TVMu.id.SD" tvg-name="TV Mu (720p) [Not 24/7]" tvg-logo="https://upload.wikimedia.org/wikipedia/id/d/d0/TvMu.png" group-title="entertainment",TV Mu (720p) [Not 24/7]
 https://e.siar.us/live/tvmu.m3u8
 #EXTINF:-1 tvg-id="TVMulhouse.fr.HD" tvg-name="TV Mulhouse (1080p)" tvg-logo="https://academie.kasumay.international/ico/radiomulhouse.png" group-title="entertainment",TV Mulhouse (1080p)
-https://tvs.kasumay.international:8080/hls/radiomulhouse.m3u8
+https://tvs.kasumay.international/hls/radiomulhouse.m3u8
 #EXTINF:-1 tvg-id="TVMuslimThailand.th.SD" tvg-name="TV Muslim Thailand" tvg-logo="https://i.imgur.com/aCFpuzW.png" group-title="documentary",TV Muslim Thailand
 https://vdo.plathong.net/tvmuslim/tvmuslim/playlist.m3u8
 #EXTINF:-1 tvg-id="TVMyjava.sk.SD" tvg-name="TV Myjava (540p)" tvg-logo="https://i.imgur.com/9f9VmvF.png" group-title="entertainment",TV Myjava (540p)
@@ -19377,7 +19289,7 @@ https://videoserver.tmcreativos.com:19360/gkemzxrrmr/gkemzxrrmr.m3u8
 https://tvo.flynetwifi.com/5crjmr1645tqt71ovagufgc1x3d/playlist.m3u8
 #EXTINF:-1 tvg-id="TVOFF.bo.SD" tvg-name="TV OFF (1080p)" tvg-logo="https://i.imgur.com/vBe1GgI.png" group-title="documentary",TV OFF (1080p)
 https://edge.enhdtv.com/tvoff/index.m3u8
-#EXTINF:-1 tvg-id="TVOJesus.es.SD" tvg-name="TVO Jesus (720p)" tvg-logo="https://tvomix.com/Logos/Tvojesus.png" group-title="entertainment",TVO Jesus (720p)
+#EXTINF:-1 tvg-id="TVOJesus.es.SD" tvg-name="TVO Jesus (720p)" tvg-logo="https://tvomix.com/Logos/Tvojesus.png" group-title="documentary",TVO Jesus (720p)
 https://cloud.tvomix.com/TVOJESUS/index.m3u8
 #EXTINF:-1 tvg-id="TVOKids.ca.SD" tvg-name="TVOKids (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Tvokids-logo.svg/960px-Tvokids-logo.svg.png" group-title="kids",TVOKids (720p)
 https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8
@@ -19495,8 +19407,6 @@ https://59d7d6f47d7fc.streamlock.net/tvqui/tvqui/playlist.m3u8
 https://cloud5.livescast.com:19360/canaltvquisqueya/canaltvquisqueya.m3u8
 #EXTINF:-1 tvg-id="TVR.cl.SD" tvg-name="TVR (Chile) (1080p) [Not 24/7]" tvg-logo="https://i.postimg.cc/prDRDZw3/TVR-Logo.png" group-title="entertainment",TVR (Chile) (1080p) [Not 24/7]
 https://unlimited1-us.dps.live/tvr/tvr.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="TVR.es.SD" tvg-name="TVR (Spain) (360p) [Not 24/7]" tvg-logo="https://i.ibb.co/nRq3YfT/Logo-Rioja-Televisi-n-S-A.png" group-title="entertainment",TVR (Spain) (360p) [Not 24/7]
-https://5924d3ad0efcf.streamlock.net/riojatv/riojatvlive/playlist.m3u8
 #EXTINF:-1 tvg-id="TVR.fr.SD" tvg-name="TVR (France) (720p)" tvg-logo="https://www.tvr.bzh/favicon-1024.png" group-title="entertainment",TVR (France) (720p)
 https://streamtv.cdn.dvmr.fr/TVR/ngrp:tvr.stream_all/master.m3u8
 #EXTINF:-1 tvg-id="TVR1.ro.HD" tvg-name="TVR 1 HD (1080i)" tvg-logo="https://i.imgur.com/CcUX1gB.png" group-title="entertainment",TVR 1 HD (1080i)
@@ -19903,8 +19813,6 @@ https://live.we2live.in/taazatv/live/playlist.m3u8
 https://ncdn.telewebion.ir/tabarestan/live/playlist.m3u8
 #EXTINF:-1 tvg-id="TabbarHits.in.SD" tvg-name="Tabbar Hits (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_TABBAR_HITS/images/LOGO_HD/image.png" group-title="music",Tabbar Hits (1080p)
 https://livingindiaottlive.akamaized.net/tabbarhits/index.m3u8
-#EXTINF:-1 tvg-id="Tac12.es.SD" tvg-name="Tac12 (1080p)" tvg-logo="https://i.imgur.com/XHOVbSu.png" group-title="entertainment",Tac12 (1080p)
-https://ingest3-video.streaming-pro.com/tac12_ABR/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="TaevasTV7.fi.SD" tvg-name="Taevas TV7 (720p)" tvg-logo="https://i.imgur.com/usXedIj.png" group-title="documentary",Taevas TV7 (720p)
 https://vod.tv7.fi/tv7-ee/smil:tv7-ee.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TahaTV.lb.SD" tvg-name="Taha TV (576p)" tvg-logo="https://i.imgur.com/hdsrxvX.png" group-title="kids",Taha TV (576p)
@@ -20017,8 +19925,6 @@ https://stream.oursnetworktv.com/latin/telaVision/playlist.m3u8
 https://tele1-live.ercdn.net/tele1/tele1.m3u8
 #EXTINF:-1 tvg-id="Tele5.pl.SD" tvg-name="Tele5 (576i)" tvg-logo="https://i.imgur.com/36ZNsIL.png" group-title="entertainment",Tele5 (576i)
 http://92.114.85.87:8012/play/a005/index.m3u8
-#EXTINF:-1 tvg-id="Tele7.es.SD" tvg-name="Tele 7 (720p)" tvg-logo="https://i.imgur.com/JcuV9ZE.png" group-title="entertainment",Tele 7 (720p)
-https://ingest2-video.streaming-pro.com/tele7_ABR/stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Tele7ABCHD.ro.SD" tvg-name="Tele7ABC HD (720p)" tvg-logo="https://i.imgur.com/CheqyWH.png" group-title="entertainment",Tele7ABC HD (720p)
 https://live.tele7abc.ro/hls/stream/index.m3u8
 #EXTINF:-1 tvg-id="Tele7music.ro.SD" tvg-name="Tele7music (576i)" tvg-logo="https://i.imgur.com/11b5W8u.png" group-title="music",Tele7music (576i)
@@ -20147,8 +20053,6 @@ https://servilive.com:3879/live/telesaltillolive.m3u8
 https://stream.mariatvcdn.com/tsd/7c59373bfdb38201b9215ff86f0ce6af.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleSanJacinto.co.SD" tvg-name="Tele San Jacinto (720p)" tvg-logo="https://i.imgur.com/t8aT4eT.png" group-title="entertainment",Tele San Jacinto (720p)
 https://vs20.live.opencaster.com/sjradio_4c916ece/index.m3u8
-#EXTINF:-1 tvg-id="TeleSucre.co.SD" tvg-name="TeleSucre (1080p)" tvg-logo="https://i.imgur.com/ho52xUP.jpeg" group-title="entertainment",TeleSucre (1080p)
-https://edge.teveo.net/live/AeABJJCCSJdweS6WIv5LUdM6sCAS7nLlpTST7azpzMLb66Hsq5maaw3AS2YqCH5ZRo2HqwahpZVchLRAMrR0bXAglC7EMhLOz0EEvsa0j3-MUXbwKQ/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleTchad.td.SD" tvg-name="Tele Tchad (1080p)" tvg-logo="https://i.imgur.com/udSzfHD.png" group-title="entertainment",Tele Tchad (1080p)
 https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleTicino.ch.SD" tvg-name="TeleTicino (720p)" tvg-logo="https://i.imgur.com/u6dLKa9.png" group-title="entertainment",TeleTicino (720p)
@@ -20283,7 +20187,7 @@ https://neon.streams.gr:8081/telekriti/index.m3u8
 https://api.new.livestream.com/accounts/17114188/events/4902226/live.m3u8
 #EXTINF:-1 tvg-id="Telelima.pe.SD" tvg-name="Telelima (1080p)" tvg-logo="https://telelima.pe/img/logo.png" group-title="entertainment",Telelima (1080p)
 https://live.telelima.net/web/index.m3u8
-#EXTINF:-1 tvg-id="Telemadrid.es.HD" tvg-name="Telemadrid HD (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/960px-TeleMadrid.svg.png" group-title="entertainment",Telemadrid HD (1080p)
+#EXTINF:-1 tvg-id="Telemadrid.es.HD" tvg-name="Telemadrid HD (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/TeleMadrid.svg/960px-TeleMadrid.svg.png" group-title="news",Telemadrid HD (1080p)
 https://live.telemadrid.cross-media.es/6389770581112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzcwNTgxMTEyIn0.kqriAMUkHT6m0V6wkCHJum_EUyL4PAi1zJMKlfmYHEU/playlist-hls.m3u8
 #EXTINF:-1 tvg-id="TelemadridINT.es.SD" tvg-name="Telemadrid INT (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/TeleMadrid_INT_Logo.jpg/960px-TeleMadrid_INT_Logo.jpg" group-title="entertainment",Telemadrid INT (720p)
 https://live.telemadrid.cross-media.es/6389768804112/eu-central-1/6416060453001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiajI5YjgyLmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjQxNjA2MDQ1MzAwMSIsImVobiI6ImxpdmUudGVsZW1hZHJpZC5jcm9zcy1tZWRpYS5lcyIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiNjQxNjA2MDQ1MzAwMSJdLCJqdGkiOiI2Mzg5NzY4ODA0MTEyIn0.BFiWvnDeEhA-nK2xb_GTgSA9SW3E72vcdXuGHYkLx2U/playlist-hls.m3u8
@@ -20367,8 +20271,6 @@ https://5a1178b42cc03.streamlock.net/telepacetrento/telepacetrento/playlist.m3u8
 http://138.121.15.230:9002/TELEPACIFICO/index.m3u8
 #EXTINF:-1 tvg-id="Telepavia.it.SD" tvg-name="Telepavia (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/66/LOGO_telePAVIA.png" group-title="entertainment",Telepavia (720p)
 http://wms.shared.streamshow.it/telepavia/telepavia/playlist.m3u8
-#EXTINF:-1 tvg-id="Telepetroleo.co.SD" tvg-name="Telepetroleo (720p)" tvg-logo="https://i.imgur.com/lvlzOCs.png" group-title="entertainment",Telepetroleo (720p)
-https://edge.teveo.net/live/AeABzztR4HGO7DDwh76zg0m4PVY0CpPGiRVg5Ni5F0D18guUzoddtPfttbSg2rP9G1MvpIHXAS_RP8FjlMZNiD6tVF5bcTHDS9mhxpanRfPaY1ufAQ/playlist.m3u8
 #EXTINF:-1 tvg-id="TeleplaySureste.mx.SD" tvg-name="Teleplay Sureste (720p)" tvg-logo="https://i.imgur.com/MeV5N08.png" group-title="entertainment",Teleplay Sureste (720p)
 https://player.tvstream.mx/livestream/teleplay/livehd/playlist.m3u8
 #EXTINF:-1 tvg-id="Teleputeshestviya.ru.SD" tvg-name="Teleputeshestviya (576p)" tvg-logo="https://i.imgur.com/eXJm1n3.png" group-title="documentary",Teleputeshestviya (576p)
@@ -20437,9 +20339,7 @@ https://tls-cl.cdnz.cl/televida/live/playlist.m3u8
 https://cnn.hostlagarto.com/televida/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisaoAcademica.mz.SD" tvg-name="Televisao Academica (576i)" tvg-logo="https://i.imgur.com/YmxGoPW.png" group-title="kids",Televisao Academica (576i)
 https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8
-#EXTINF:-1 tvg-id="TelevisionAranda.es.SD" tvg-name="Television Aranda (720p)" tvg-logo="https://i.imgur.com/FwIIdKG.png" group-title="entertainment",Television Aranda (720p)
-https://cloud.streamingconnect.tv/hls/telearanda/telearanda.m3u8
-#EXTINF:-1 tvg-id="TelevisionCanaria.es.SD" tvg-name="Television Canaria (1080p)" tvg-logo="https://rtvc.es/archivos/2020/03/logo-mobilretina.png" group-title="entertainment",Television Canaria (1080p)
+#EXTINF:-1 tvg-id="TelevisionCanaria.es.SD" tvg-name="Television Canaria (1080p)" tvg-logo="https://rtvc.es/archivos/2020/03/logo-mobilretina.png" group-title="news",Television Canaria (1080p)
 https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TelevisionCaribbean.kn.SD" tvg-name="Television Caribbean (1080p)" tvg-logo="https://i.imgur.com/Ogw0COv.png" group-title="entertainment",Television Caribbean (1080p)
 https://live.kingdom-tv.com:3545/stream/play.m3u8
@@ -20835,7 +20735,7 @@ https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlis
 https://streaming14.huberwebmedia.at/LiveApp/streams/livestream.m3u8
 #EXTINF:-1 tvg-id="TiszaTV.hu.SD" tvg-name="Tisza TV (576p) [Not 24/7]" tvg-logo="https://i.imgur.com/Q2bShnh.png" group-title="entertainment",Tisza TV (576p) [Not 24/7]
 https://www.tiszatv.hu/onlinetv/tiszatv_1.m3u8
-#EXTINF:-1 tvg-id="TitoTV.es.HD" tvg-name="Tito TV (720p)" tvg-logo="https://tvomix.com/Logos/Titotv.png" group-title="entertainment",Tito TV (720p)
+#EXTINF:-1 tvg-id="TitoTV.es.HD" tvg-name="Tito TV (720p)" tvg-logo="https://tvomix.com/Logos/Titotv.png" group-title="music",Tito TV (720p)
 https://cloud.tvomix.com/TITOTV/index.m3u8
 #EXTINF:-1 tvg-id="Tivi6.tr.SD" tvg-name="Tivi 6 (720p)" tvg-logo="https://i.imgur.com/Mbi0jbz.png" group-title="entertainment",Tivi 6 (720p)
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
@@ -20919,8 +20819,6 @@ https://tv.wracanal10.com:3012/live/latoratvlive.m3u8
 https://us.streaminghd.cl/torococotelevision/video.m3u8
 #EXTINF:-1 tvg-id="Toronto360TV.ca.SD" tvg-name="Toronto 360 TV (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/YJYdHKO.png" group-title="entertainment",Toronto 360 TV (720p) [Not 24/7]
 http://cdn3.toronto360.tv:8081/toronto360/hd/playlist.m3u8
-#EXTINF:-1 tvg-id="Torrevision.es.SD" tvg-name="Torrevision" tvg-logo="https://i.imgur.com/3Kb01OO.png" group-title="entertainment",Torrevision
-https://cdnlivevlc.codev8.net/canaltorremolinoslive/smil:channel1.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="TortuesNinjaTV.us.CA" tvg-name="Tortues Ninja TV (720p)" tvg-logo="https://images.pluto.tv/channels/62e9566e27ce19000732ec85/colorLogoPNG.png" group-title="kids",Tortues Ninja TV (720p)
 https://jmp2.uk/plu-62e9566e27ce19000732ec85.m3u8
 #EXTINF:-1 tvg-id="Tosh0.us.SD" tvg-name="Tosh.0" tvg-logo="https://i.imgur.com/sXkluxg.png" group-title="entertainment",Tosh.0
@@ -21511,8 +21409,6 @@ https://vivo.solumedia.com:19360/vivetv/vivetv.m3u8
 http://45.163.139.42:8000/play/a03d/index.m3u8
 #EXTINF:-1 tvg-id="VNP.pe.SD" tvg-name="VNP" tvg-logo="https://i.imgur.com/TOnknEW.png" group-title="news",VNP
 https://videoserver.tmcreativos.com:19360/visionnoticias/visionnoticias.m3u8
-#EXTINF:-1 tvg-id="VOTV.es.SD" tvg-name="VOTV (1080p)" tvg-logo="https://i.imgur.com/1g2Z64L.png" group-title="entertainment",VOTV (1080p)
-https://ingest2-video.streaming-pro.com/votv/streaming_web/playlist.m3u8
 #EXTINF:-1 tvg-id="VOX.de.SD" tvg-name="VOX" tvg-logo="https://i.imgur.com/QPcmfZb.png" group-title="entertainment",VOX
 https://dash4.antik.sk/live/test_vox_tizen/playlist.m3u8
 #EXTINF:-1 tvg-id="VOXMusicTV.pl.SD" tvg-name="VOX Music TV (1080p)" tvg-logo="https://i.imgur.com/N993msF.png" group-title="music",VOX Music TV (1080p)
@@ -22111,7 +22007,7 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/68.m3u8
 http://88.212.15.50/live/warner_tv/index.m3u8
 #EXTINF:-1 tvg-id="WarnerTV.ro.SD" tvg-name="Warner TV (Romania) (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="movies",Warner TV (Romania) (576i)
 http://91.235.165.117:8001/play/a08h/index.m3u8
-#EXTINF:-1 tvg-id="WarnerTVAsia.us.SD" tvg-name="Warner TV Asia (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Warner2018LA.png/960px-Warner2018LA.png" group-title="movies",Warner TV Asia (720p)
+#EXTINF:-1 tvg-id="WarnerTVAsia.us.SD" tvg-name="Warner TV Asia (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/WarnerTV_2021.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=original" group-title="movies",Warner TV Asia (720p)
 https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
 #EXTINF:-1 tvg-id="WasatTV.ly.SD" tvg-name="Wasat TV (1080p)" tvg-logo="https://i.imgur.com/f9pL2NE.png" group-title="entertainment",Wasat TV (1080p)
 https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8
