@@ -1,11 +1,11 @@
 # Core IPTV Generation Report
 
-## Playlist Log @ 2026-12-20 18:44 UTC
+## Playlist Log @ 2026-12-20 23:46 UTC
 
-### ✅ Active Streams: 224
+### ✅ Active Streams: 199
 ❌ Dead Streams: 9
 
-_Skipped 477 dead live-event streams — event links expire when the match ends._
+_Skipped 451 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
@@ -32,11 +32,11 @@ _Skipped 477 dead live-event streams — event links expire when the match ends.
 | Documentary & Reality | 17 |
 | Entertainment | 59 |
 | Kids & Family | 10 |
-| Live - American Football | 83 |
-| Live - Basketball | 1 |
-| Live - Hockey | 16 |
-| Live - Other Events | 207 |
-| Live - Soccer | 228 |
+| Live - American Football | 58 |
+| Live - Basketball | 20 |
+| Live - Hockey | 33 |
+| Live - Other Events | 179 |
+| Live - Soccer | 194 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
