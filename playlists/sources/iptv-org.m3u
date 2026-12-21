@@ -6317,6 +6317,8 @@ https://xumo-xumoent-vc-117-a3ga4.fast.nbcuni.com/live/master.m3u8
 http://78.108.244.134:8899/ekids
 #EXTINF:-1 tvg-id="ELDEBER.bo.SD" tvg-name="EL DEBER (1080p)" tvg-logo="https://www.trabajopolis.bo/attachment/images/cw600_ch315_sw585_sh300_clfff_q100_id618378_8e3aaf1db590f10.jpeg" group-title="entertainment",EL DEBER (1080p)
 https://master.tucableip.com/eldebertv/index.m3u8
+#EXTINF:-1 tvg-id="ELatinAmerica.us.Andes" tvg-name="E! Latin America Andes (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="news",E! Latin America Andes (720p)
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us.Colombia" tvg-name="E! Latin America Colombia (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="news",E! Latin America Colombia (1080p)
 http://38.134.250.110:8000/play/a00x/index.m3u8
 #EXTINF:-1 tvg-id="ELatinAmerica.us.Mexico" tvg-name="E! Latin America Mexico (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/E%21_Logo_2012.svg/500px-E%21_Logo_2012.svg.png" group-title="news",E! Latin America Mexico (720p)
@@ -7211,6 +7213,8 @@ https://rjrfame-ioriver-cdn.encoders.immergo.tv/master.m3u8
 https://jmp2.uk/plu-61c19c8c9863900007acaa57.m3u8
 #EXTINF:-1 tvg-id="FamilyTies.us.SD" tvg-name="Family Ties" tvg-logo="https://i.imgur.com/WJEkKCb.png" group-title="entertainment",Family Ties
 https://jmp2.uk/plu-5f77939a630f530007dde654.m3u8
+#EXTINF:-1 tvg-id="FanDuelTV.us.SD" tvg-name="FanDuel TV (720p)" tvg-logo="https://i.imgur.com/YPHrFU0.png" group-title="sports",FanDuel TV (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8
 #EXTINF:-1 tvg-id="Fann.ae.SD" tvg-name="Fann (1080p)" tvg-logo="https://i.imgur.com/bQWhS0W.png" group-title="entertainment",Fann (1080p)
 http://edge01.cdn.omxx.net/live/ar/ae/osn/fan/index.m3u8
 #EXTINF:-1 tvg-id="FanoTV.it.SD" tvg-name="Fano TV (1080p)" tvg-logo="https://i.imgur.com/rN6h7XU.png" group-title="entertainment",Fano TV (1080p)
@@ -8333,8 +8337,8 @@ https://live.castmaxcloud.com/live/hstv.m3u8
 https://ms7.mx-cd.net/tv/286-3043214/HTR_Media_TV.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="HTSporTV.tr.SD" tvg-name="HTSpor TV (1080p)" tvg-logo="https://www.htspor.com/images/manifest/social-share-logo.png" group-title="sports",HTSpor TV (1080p)
 https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web
-#EXTINF:-1 tvg-id="HTV.us.SD" tvg-name="HTV (720p)" tvg-logo="https://i.imgur.com/NlKFNHS.png" group-title="music",HTV (720p)
-http://45.171.64.30:6060/play/a012/index.m3u8
+#EXTINF:-1 tvg-id="HTV.us.SD" tvg-name="HTV (1080p)" tvg-logo="https://i.imgur.com/NlKFNHS.png" group-title="music",HTV (1080p)
+http://190.121.140.222:8081/HTV/index.m3u8
 #EXTINF:-1 tvg-id="HTV1.vn.SD" tvg-name="HTV1 (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/04/HTV1.png/960px-HTV1.png" group-title="entertainment",HTV1 (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=190
 #EXTINF:-1 tvg-id="HTV1HoustonTelevision.us.SD" tvg-name="HTV 1 Houston Television (720p)" tvg-logo="https://i.imgur.com/zvj1boM.jpg" group-title="news",HTV 1 Houston Television (720p)
@@ -16007,8 +16011,6 @@ https://streaming.rtvmarbella.tv/hls/streamingweb.m3u8
 https://watch.haitilive.net/freehb/rtvs/index.m3u8
 #EXTINF:-1 tvg-id="RadioTelevizijaBanovina.hr.SD" tvg-name="Radio Televizija Banovina (1080p) [Not 24/7]" tvg-logo="https://i.imgur.com/gCFgC5D.png" group-title="entertainment",Radio Televizija Banovina (1080p) [Not 24/7]
 https://pool.alter-media.hr:1936/live/myStream/playlist.m3u8?DVR=
-#EXTINF:-1 tvg-id="RadioTicinoChannel.it.SD" tvg-name="Radio Ticino Channel (1080p)" tvg-logo="https://i.imgur.com/aY715xZ.png" group-title="entertainment",Radio Ticino Channel (1080p)
-https://radioticino.com/tv.m3u8
 #EXTINF:-1 tvg-id="RadioToppers.nl.SD" tvg-name="RadioToppers (720p)" tvg-logo="https://i.imgur.com/9OMsUd7.png" group-title="entertainment",RadioToppers (720p)
 https://server-67.stream-server.nl:1936/RadioToppers/RadioToppers/playlist.m3u8
 #EXTINF:-1 tvg-id="RadioTropical.pe.SD" tvg-name="Radio Tropical (480p) [Not 24/7]" tvg-logo="https://i.imgur.com/TBPVOBI.png" group-title="music",Radio Tropical (480p) [Not 24/7]
