@@ -1,20 +1,18 @@
 # Core IPTV Generation Report
 
-## Playlist Log @ 2026-12-23 00:38 UTC
+## Playlist Log @ 2026-12-23 08:59 UTC
 
-### ✅ Active Streams: 233
-❌ Dead Streams: 15
+### ✅ Active Streams: 179
+❌ Dead Streams: 13
 
-_Skipped 154 dead live-event streams — event links expire when the match ends._
+_Skipped 170 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
-| [Investigation Discovery](http://212.5.144.156:8080/id/index.m3u8) | Documentary & Reality | HTTP Error (404) |
 | [CBS](https://cache0.wonvt.st/live/18zia8u0v5w85l09aee8c/master.m3u8) | Entertainment | HTTP Error (403) |
 | [MeTV](http://12.186.20.98:5004/auto/v30.3) | Entertainment | HTTP Error (503) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
 | [Telemundo](https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8) | Entertainment | HTTP Error (403) |
-| [Nick Jr](http://212.5.144.156:8080/nickjr/index.m3u8) | Kids & Family | HTTP Error (404) |
 | [ESPNEWS](https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8) | News & Weather | HTTP Error (403) |
 | [CBS Sports Network](https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8) | Sports | HTTP Error (403) |
 | [ESPN](https://cache0.wonvt.st/live/0xq7oyj0dzt67w1immdya/master.m3u8) | Sports | HTTP Error (403) |
@@ -38,11 +36,11 @@ _Skipped 154 dead live-event streams — event links expire when the match ends.
 | Documentary & Reality | 17 |
 | Entertainment | 59 |
 | Kids & Family | 10 |
-| Live - American Football | 4 |
+| Live - American Football | 6 |
 | Live - Basketball | 13 |
-| Live - Hockey | 81 |
-| Live - Other Events | 92 |
-| Live - Soccer | 37 |
+| Live - Hockey | 80 |
+| Live - Other Events | 67 |
+| Live - Soccer | 21 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
