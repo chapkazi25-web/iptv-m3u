@@ -1,25 +1,18 @@
 # Core IPTV Generation Report
 
-## Playlist Log @ 2026-12-24 00:39 UTC
+## Playlist Log @ 2026-12-24 09:09 UTC
 
-### ✅ Active Streams: 209
-❌ Dead Streams: 20
+### ✅ Active Streams: 176
+❌ Dead Streams: 13
 
-_Skipped 112 dead live-event streams — event links expire when the match ends._
+_Skipped 127 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
-| [Discovery Channel](http://212.5.144.156:8080/discovery/index.m3u8) | Documentary & Reality | HTTP Error (403) |
-| [History Channel](http://212.5.144.156:8080/history/index.m3u8) | Documentary & Reality | HTTP Error (403) |
-| [Investigation Discovery](http://212.5.144.156:8080/id/index.m3u8) | Documentary & Reality | HTTP Error (403) |
-| [Nat Geo](http://212.5.144.156:8080/natgeo/index.m3u8) | Documentary & Reality | HTTP Error (403) |
 | [CBS](https://cache0.wonvt.st/live/18zia8u0v5w85l09aee8c/master.m3u8) | Entertainment | HTTP Error (403) |
 | [MeTV](http://12.186.20.98:5004/auto/v30.3) | Entertainment | HTTP Error (503) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
-| [Russia 24](https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8) | Entertainment | URL Error (timed out) |
 | [Telemundo](https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8) | Entertainment | HTTP Error (403) |
-| [Disney Channel](http://212.5.144.156:8080/disney/index.m3u8) | Kids & Family | HTTP Error (403) |
-| [Nick Jr](http://212.5.144.156:8080/nickjr/index.m3u8) | Kids & Family | HTTP Error (403) |
 | [ESPNEWS](https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8) | News & Weather | HTTP Error (403) |
 | [CBS Sports Network](https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8) | Sports | HTTP Error (403) |
 | [ESPN](https://cache0.wonvt.st/live/0xq7oyj0dzt67w1immdya/master.m3u8) | Sports | HTTP Error (403) |
@@ -43,11 +36,11 @@ _Skipped 112 dead live-event streams — event links expire when the match ends.
 | Documentary & Reality | 17 |
 | Entertainment | 59 |
 | Kids & Family | 10 |
-| Live - American Football | 5 |
-| Live - Basketball | 55 |
+| Live - American Football | 4 |
+| Live - Basketball | 38 |
 | Live - Hockey | 11 |
-| Live - Other Events | 89 |
-| Live - Soccer | 6 |
+| Live - Other Events | 84 |
+| Live - Soccer | 4 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
