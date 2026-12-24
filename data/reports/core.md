@@ -1,21 +1,29 @@
 # Core IPTV Generation Report
 
-## Playlist Log @ 2026-12-24 09:09 UTC
+## Playlist Log @ 2026-12-24 20:09 UTC
 
-### ✅ Active Streams: 176
-❌ Dead Streams: 13
+### ✅ Active Streams: 158
+❌ Dead Streams: 21
 
-_Skipped 127 dead live-event streams — event links expire when the match ends._
+_Skipped 39 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
 | [CBS](https://cache0.wonvt.st/live/18zia8u0v5w85l09aee8c/master.m3u8) | Entertainment | HTTP Error (403) |
+| [Comedy Central](http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8) | Entertainment | URL Error (timed out) |
+| [FX](http://23.237.104.27:8080/USA_FX/index.m3u8) | Entertainment | URL Error (timed out) |
+| [FXX](http://23.237.104.27:8080/USA_FXX/index.m3u8) | Entertainment | URL Error (timed out) |
 | [MeTV](http://12.186.20.98:5004/auto/v30.3) | Entertainment | HTTP Error (503) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
 | [Telemundo](https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8) | Entertainment | HTTP Error (403) |
+| [Nickelodeon](http://23.237.104.27:8080/USA_NICKELODEON/tracks-v1a1/mono.m3u8) | Kids & Family | URL Error (timed out) |
+| [Hallmark Channel](http://23.237.104.27:8080/USA_HALLMARK/index.m3u8) | Movies & Premium | URL Error (timed out) |
+| [Lifetime Movie Network](http://23.237.104.27:8080/USA_LMN/index.m3u8) | Movies & Premium | URL Error (timed out) |
+| [Starz](http://23.237.104.27:8080/USA_STARZ/index.m3u8) | Movies & Premium | URL Error (timed out) |
 | [ESPNEWS](https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8) | News & Weather | HTTP Error (403) |
 | [CBS Sports Network](https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8) | Sports | HTTP Error (403) |
 | [ESPN](https://cache0.wonvt.st/live/0xq7oyj0dzt67w1immdya/master.m3u8) | Sports | HTTP Error (403) |
+| [NFL Network](http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8) | Sports | URL Error (timed out) |
 | [Sky Sports Action](http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8) | Sports | HTTP Error (404) |
 | [Sky Sports F1](http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8) | Sports | HTTP Error (404) |
 | [Sky Sports Premier League](http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8) | Sports | HTTP Error (404) |
@@ -36,11 +44,10 @@ _Skipped 127 dead live-event streams — event links expire when the match ends.
 | Documentary & Reality | 17 |
 | Entertainment | 59 |
 | Kids & Family | 10 |
-| Live - American Football | 4 |
-| Live - Basketball | 38 |
+| Live - American Football | 3 |
 | Live - Hockey | 11 |
-| Live - Other Events | 84 |
-| Live - Soccer | 4 |
+| Live - Other Events | 27 |
+| Live - Racing | 2 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
