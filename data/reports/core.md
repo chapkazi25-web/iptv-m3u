@@ -1,16 +1,15 @@
 # Core IPTV Generation Report
 
-## Playlist Log @ 2026-12-25 09:21 UTC
+## Playlist Log @ 2026-12-25 20:00 UTC
 
-### ✅ Active Streams: 161
-❌ Dead Streams: 14
+### ✅ Active Streams: 163
+❌ Dead Streams: 13
 
-_Skipped 43 dead live-event streams — event links expire when the match ends._
+_Skipped 42 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
 | [CBS](https://cache0.wonvt.st/live/18zia8u0v5w85l09aee8c/master.m3u8) | Entertainment | HTTP Error (403) |
-| [Laff TV](https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8) | Entertainment | HTTP Error (404) |
 | [MeTV](http://12.186.20.98:5004/auto/v30.3) | Entertainment | HTTP Error (503) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
 | [Telemundo](https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8) | Entertainment | HTTP Error (403) |
