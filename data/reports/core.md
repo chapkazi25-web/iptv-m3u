@@ -1,11 +1,11 @@
 # Core IPTV Generation Report
 
-## Playlist Log @ 2026-12-24 20:09 UTC
+## Playlist Log @ 2026-12-25 00:33 UTC
 
-### ✅ Active Streams: 158
+### ✅ Active Streams: 155
 ❌ Dead Streams: 21
 
-_Skipped 39 dead live-event streams — event links expire when the match ends._
+_Skipped 42 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
