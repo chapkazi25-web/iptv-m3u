@@ -1,11 +1,11 @@
 # Core IPTV Generation Report
 
-## Playlist Log @ 2026-12-26 19:00 UTC
+## Playlist Log @ 2026-12-26 23:53 UTC
 
-### ✅ Active Streams: 186
-❌ Dead Streams: 8
+### ✅ Active Streams: 209
+❌ Dead Streams: 7
 
-_Skipped 204 dead live-event streams — event links expire when the match ends._
+_Skipped 191 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
@@ -13,7 +13,6 @@ _Skipped 204 dead live-event streams — event links expire when the match ends.
 | [CBS](https://cache0.wonvt.st/live/18zia8u0v5w85l09aee8c/master.m3u8) | Entertainment | HTTP Error (403) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
 | [CBS Sports Network](https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8) | Sports | HTTP Error (403) |
-| [NBA TV](http://23.237.104.106:8080/USA_NBA/index.m3u8) | Sports | HTTP Error (404) |
 | [SportsNet New York](https://cache0.wonvt.st/live/0hiq6c61a1o18r1kmwr4v/master.m3u8) | Sports | HTTP Error (403) |
 | [TSN 3](https://cache0.wonvt.st/live/165ku6e0bww1fs0ol7svn/master.m3u8) | Sports | HTTP Error (403) |
 | [TSN 5](https://cache0.wonvt.st/live/0in1i4q11fbx250cx88k4/master.m3u8) | Sports | HTTP Error (403) |
@@ -31,10 +30,10 @@ _Skipped 204 dead live-event streams — event links expire when the match ends.
 | Documentary & Reality | 16 |
 | Entertainment | 61 |
 | Kids & Family | 11 |
-| Live - American Football | 26 |
-| Live - Basketball | 4 |
-| Live - Hockey | 15 |
-| Live - Other Events | 178 |
+| Live - American Football | 39 |
+| Live - Basketball | 21 |
+| Live - Hockey | 44 |
+| Live - Other Events | 128 |
 | Live - Soccer | 1 |
 | Movies & Premium | 16 |
 | Music | 5 |
