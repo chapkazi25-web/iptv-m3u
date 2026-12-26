@@ -1,18 +1,24 @@
 # Core IPTV Generation Report
 
-## Playlist Log @ 2026-12-26 00:24 UTC
+## Playlist Log @ 2026-12-26 08:55 UTC
 
-### ✅ Active Streams: 176
-❌ Dead Streams: 8
+### ✅ Active Streams: 160
+❌ Dead Streams: 14
 
-_Skipped 141 dead live-event streams — event links expire when the match ends._
+_Skipped 157 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
+| [Discovery Channel](http://212.5.144.156:8080/discovery/index.m3u8) | Documentary & Reality | HTTP Error (403) |
+| [History Channel](http://212.5.144.156:8080/history/index.m3u8) | Documentary & Reality | HTTP Error (403) |
+| [Investigation Discovery](http://212.5.144.156:8080/id/index.m3u8) | Documentary & Reality | HTTP Error (403) |
+| [Nat Geo](http://212.5.144.156:8080/natgeo/index.m3u8) | Documentary & Reality | HTTP Error (403) |
 | [CBS](https://cache0.wonvt.st/live/18zia8u0v5w85l09aee8c/master.m3u8) | Entertainment | HTTP Error (403) |
 | [MeTV](http://12.186.20.98:5004/auto/v30.3) | Entertainment | HTTP Error (503) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
 | [Telemundo](https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8) | Entertainment | HTTP Error (403) |
+| [Disney Channel](http://212.5.144.156:8080/disney/index.m3u8) | Kids & Family | HTTP Error (403) |
+| [Nick Jr](http://212.5.144.156:8080/nickjr/index.m3u8) | Kids & Family | HTTP Error (403) |
 | [ESPNEWS](https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8) | News & Weather | HTTP Error (403) |
 | [CBS Sports Network](https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8) | Sports | HTTP Error (403) |
 | [ESPN](https://cache0.wonvt.st/live/0xq7oyj0dzt67w1immdya/master.m3u8) | Sports | HTTP Error (403) |
@@ -31,10 +37,10 @@ _Skipped 141 dead live-event streams — event links expire when the match ends.
 | Documentary & Reality | 16 |
 | Entertainment | 60 |
 | Kids & Family | 10 |
-| Live - American Football | 33 |
-| Live - Basketball | 10 |
+| Live - American Football | 34 |
+| Live - Basketball | 11 |
 | Live - Hockey | 11 |
-| Live - Other Events | 101 |
+| Live - Other Events | 105 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
