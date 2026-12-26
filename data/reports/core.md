@@ -1,11 +1,11 @@
 # Core IPTV Generation Report
 
-## Playlist Log @ 2026-12-25 20:00 UTC
+## Playlist Log @ 2026-12-26 00:24 UTC
 
-### ✅ Active Streams: 163
-❌ Dead Streams: 13
+### ✅ Active Streams: 176
+❌ Dead Streams: 8
 
-_Skipped 42 dead live-event streams — event links expire when the match ends._
+_Skipped 141 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
@@ -16,11 +16,6 @@ _Skipped 42 dead live-event streams — event links expire when the match ends._
 | [ESPNEWS](https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8) | News & Weather | HTTP Error (403) |
 | [CBS Sports Network](https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8) | Sports | HTTP Error (403) |
 | [ESPN](https://cache0.wonvt.st/live/0xq7oyj0dzt67w1immdya/master.m3u8) | Sports | HTTP Error (403) |
-| [Sky Sports Action](http://stream.bottledesk.net/p/AQNASgYGemc/index.m3u8) | Sports | HTTP Error (404) |
-| [Sky Sports F1](http://stream.bottledesk.net/p/AwZGQwwEZA/index.m3u8) | Sports | HTTP Error (404) |
-| [Sky Sports Premier League](http://stream.bottledesk.net/p/AAxBRQEBc2c/index.m3u8) | Sports | HTTP Error (404) |
-| [TSN 1](https://tvsen5.aynaott.com/tsn1/index.m3u8) | Sports | HTTP Error (404) |
-| [TSN 2](https://tvsen5.aynaott.com/tsn2/index.m3u8) | Sports | HTTP Error (404) |
 | [TSN 5](https://cache0.wonvt.st/live/0in1i4q11fbx250cx88k4/master.m3u8) | Sports | HTTP Error (403) |
 
 ---
@@ -33,17 +28,17 @@ _Skipped 42 dead live-event streams — event links expire when the match ends._
 
 | Category | Channels |
 | --- | ---: |
-| Documentary & Reality | 17 |
-| Entertainment | 59 |
+| Documentary & Reality | 16 |
+| Entertainment | 60 |
 | Kids & Family | 10 |
-| Live - American Football | 3 |
+| Live - American Football | 33 |
+| Live - Basketball | 10 |
 | Live - Hockey | 11 |
-| Live - Other Events | 27 |
-| Live - Racing | 2 |
+| Live - Other Events | 101 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
-| Sports | 30 |
+| Sports | 25 |
 
 ### Sources
 
