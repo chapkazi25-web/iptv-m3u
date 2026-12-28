@@ -1,15 +1,14 @@
 # Core IPTV Generation Report
 
-## Playlist Log @ 2026-12-28 00:08 UTC
+## Playlist Log @ 2026-12-28 10:09 UTC
 
-### ✅ Active Streams: 220
-❌ Dead Streams: 6
+### ✅ Active Streams: 189
+❌ Dead Streams: 5
 
-_Skipped 241 dead live-event streams — event links expire when the match ends._
+_Skipped 207 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
-| [Laff TV](https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8) | Entertainment | HTTP Error (404) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
 | [ESPNEWS](https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8) | News & Weather | HTTP Error (403) |
 | [CBS Sports Network](https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8) | Sports | HTTP Error (403) |
@@ -27,17 +26,17 @@ _Skipped 241 dead live-event streams — event links expire when the match ends.
 | Category | Channels |
 | --- | ---: |
 | Documentary & Reality | 16 |
-| Entertainment | 61 |
+| Entertainment | 60 |
 | Kids & Family | 10 |
-| Live - American Football | 75 |
-| Live - Basketball | 36 |
-| Live - Hockey | 38 |
-| Live - Other Events | 131 |
-| Live - Soccer | 14 |
+| Live - American Football | 51 |
+| Live - Basketball | 25 |
+| Live - Hockey | 28 |
+| Live - Other Events | 112 |
+| Live - Soccer | 12 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
-| Sports | 27 |
+| Sports | 28 |
 
 ### Sources
 
