@@ -1,22 +1,20 @@
 # Core IPTV Generation Report
 
-## Playlist Log @ 2026-12-30 09:43 UTC
+## Playlist Log @ 2026-12-30 20:51 UTC
 
-### ✅ Active Streams: 197
-❌ Dead Streams: 11
+### ✅ Active Streams: 211
+❌ Dead Streams: 9
 
-_Skipped 229 dead live-event streams — event links expire when the match ends._
+_Skipped 202 dead live-event streams — event links expire when the match ends._
 
 | Channel | Category | Error (Code) |
 | --- | --- | --- |
-| [Discovery Channel](http://212.5.144.156:8080/discovery/index.m3u8) | Documentary & Reality | HTTP Error (403) |
-| [History Channel](http://212.5.144.156:8080/history/index.m3u8) | Documentary & Reality | HTTP Error (403) |
-| [Investigation Discovery](http://212.5.144.156:8080/id/index.m3u8) | Documentary & Reality | HTTP Error (403) |
 | [NBC](https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8) | Entertainment | HTTP Error (403) |
 | [Univisión](http://201.216.147.90:8729/play/a0pa) | Entertainment | URL Error (Connection refused) |
-| [Disney Channel](http://212.5.144.156:8080/disney/index.m3u8) | Kids & Family | HTTP Error (403) |
-| [Nick Jr.](http://212.5.144.156:8080/nickjr/index.m3u8) | Kids & Family | HTTP Error (403) |
+| [AMC](https://tvsen6.aynaott.com/sdgavberybaSHng/index.m3u8) | Movies & Premium | HTTP Error (404) |
 | [ESPNEWS](https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8) | News & Weather | HTTP Error (403) |
+| [Fox Business](https://tvsen6.aynaott.com/foxbusinesszdh/index.m3u8) | News & Weather | HTTP Error (404) |
+| [beIN Sports USA](https://tvsen6.aynaott.com/beinsportssftjsfhh/index.m3u8) | Sports | HTTP Error (404) |
 | [CBS Sports Network](https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8) | Sports | HTTP Error (403) |
 | [TSN 3](https://cache0.wonvt.st/live/165ku6e0bww1fs0ol7svn/master.m3u8) | Sports | HTTP Error (403) |
 | [TSN 5](https://cache0.wonvt.st/live/0in1i4q11fbx250cx88k4/master.m3u8) | Sports | HTTP Error (403) |
@@ -34,11 +32,13 @@ _Skipped 229 dead live-event streams — event links expire when the match ends.
 | Documentary & Reality | 16 |
 | Entertainment | 60 |
 | Kids & Family | 10 |
-| Live - American Football | 5 |
-| Live - Basketball | 39 |
-| Live - Hockey | 87 |
-| Live - Other Events | 131 |
-| Live - Soccer | 3 |
+| Live - American Football | 8 |
+| Live - Basketball | 6 |
+| Live - Hockey | 17 |
+| Live - Other Events | 204 |
+| Live - Racing | 2 |
+| Live - Soccer | 12 |
+| Live - Tennis | 1 |
 | Movies & Premium | 16 |
 | Music | 5 |
 | News & Weather | 38 |
